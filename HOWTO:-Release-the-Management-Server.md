@@ -13,8 +13,8 @@ The maven-release-plugin is configured to handle the deployment yet some additio
 1. Create an account on [Sonatype's OSSRH JIRA](https://issues.sonatype.org/secure/Signup!default.jspa)
 2. Contact akarasulu @ apache.org to request authorization to deploy to the subutai.io repository
 3. Generate or import your gpg key which you will be using for release signing purposes. More information can be found [here](http://central.sonatype.org/pages/working-with-pgp-signatures.html).
-4. All release managers should be using 2-factor authentication on the github. Please set this up on your github settings account. You can set it up [here](https://github.com/settings/security). You will need to generate a token for your github account to be configured in your maven `~/.m2/settings.xml` configuration file.
-5. Log into the OSSRH Nexus and create a security token for your user ID. The same credentials you used for creating your Sonatype JIRA account will be used. This token will also be set in your maven `~/.m2/settings.xml` file so the release plugin can use it to deploy to OSSRH.
+4. All release managers should be using 2-factor authentication on the github. Please set this up on your github settings account. You can set it up [here](https://github.com/settings/security). You will need to generate a token for your github account to be configured in your maven `~/.m2/settings.xml` configuration file. You can do that [here](https://github.com/settings/tokens).
+5. Log into the [OSSRH Nexus](https://oss.sonatype.org/#welcome) and create a security token for your user ID. The same credentials you used for creating your Sonatype JIRA account will be used. This token will also be set in your maven `~/.m2/settings.xml` file so the release plugin can use it to deploy to OSSRH.
 
 ### Maven Configuration Settings
 
