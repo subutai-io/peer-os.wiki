@@ -1,6 +1,6 @@
 ## Goals
 
-Provide the information needed for someone in the role of release engineer or release manager to release and deploy Subutai Social's OSGi/Karaf based Management Server while abiding by gitflow conventions. A release from the Maven perspective implies:
+Provide the information needed for someone in the role of release engineer or release manager to release and deploy Subutai Social's OSGi/Karaf based Management Server. A release from the Maven perspective implies:
 
 * branching to a release branch
 * upgrading all POM's in multiproject structure to next release version
@@ -12,7 +12,7 @@ Provide the information needed for someone in the role of release engineer or re
 
 ## Background
 
-The maven-release-plugin is configured to deploy snapshot and release builds through the Sonatype OSS Repository Hosting service. The release build deploy to the Maven Central Repository through Sonatype's OSSRH Nexus this way: snapshot releases are NOT deployed to Maven Central anymore. The gitflow branching convention is used for managing feature, hotfix, and release branches.
+The maven-release-plugin is configured to deploy snapshot and release builds through the Sonatype OSS Repository Hosting service. Release builds deploy to the Maven Central Repository through Sonatype's OSSRH Nexus this way: snapshot releases are NOT deployed to Maven Central anymore. The gitflow branching convention is used for managing feature, hotfix, and release branches.
 
 ## Setup Requirements
 
@@ -66,3 +66,15 @@ Get your parameters from various sources listed above. Then apply to the setting
   </activeProfiles>
 </settings>
 ```
+
+## Release Steps
+
+NOTE: We use dev instead of develop as the name of the development integration branch.
+
+1. Execute `git checkout -b release-${next.release.version} dev`
+2. Execute `mvn -DsubutaiRelease release:prepare` which should fail until we fix #341
+3. Execute `mvn clean install` which will build all artifacts need with the new release version
+4. Re-execute command 2 above, this time it will work (this is a workaround until we fix #341)
+5. Execute `mvn -DsubutaiRelease release:perform`
+6. Check the [OSSRH Nexus Repository](https://oss.sonatype.org/#nexus-search;quick~subutai)
+7. Merge back to dev, then to master.
