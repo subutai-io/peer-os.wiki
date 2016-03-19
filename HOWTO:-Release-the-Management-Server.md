@@ -1,0 +1,60 @@
+== Goals ==
+
+Provide the information needed for someone in the role of release engineer or release manager to release and deploy Subutai Social's OSGi/Karaf based Management Server.
+
+== Background ==
+
+The maven-release-plugin is configured to deploy snapshot and release builds through the Sonatype OSS Repository Hosting service. The release build deploy to the Maven Central Repository through Sonatype's OSSRH Nexus this way: snapshot releases are NOT deployed to Maven Central anymore. The gitflow branching convention is used for managing feature, hotfix, and release branches.
+
+== Setup Requirements ==
+
+The maven-release-plugin is configured to handle the deployment yet some additional maven, gpg, github, and OSSRH configuration will be required by the release manager to use this mechanism.
+
+1. Create an account on [Sonatype's OSSRH JIRA](https://issues.sonatype.org/secure/Signup!default.jspa)
+2. Contact akarasulu @ apache.org to request authorization to deploy to the subutai.io repository
+3. Generate or import your gpg key which you will be using for release signing purposes. More information can be found [here](http://central.sonatype.org/pages/working-with-pgp-signatures.html).
+4. All release managers should be using 2-factor authentication on the github. Please set this up on your github settings account. You can set it up [here](https://github.com/settings/security). You will need to generate a token for your github account to be configured in your maven `~/.m2/settings.xml` configuration file.
+5. Log into the OSSRH Nexus and create a security token for your user ID. The same credentials you used for creating your Sonatype JIRA account will be used. This token will also be set in your maven `~/.m2/settings.xml` file so the release plugin can use it to deploy to OSSRH.
+
+=== Maven Configuration Settings ===
+
+Get your parameters from various sources listed above. Then apply to the settings.xml template below and put it into your .m2 directory. Replace the parameters (those like ${foo.bar} with the values collected in steps above.
+
+
+```
+<settings>
+  <servers>
+    <server>
+      <id>ossrh</id>
+      <username>${ossrh.nexus.username.token}</username>
+      <password>${ossrh.nexus.token}</password>
+    </server>
+  </servers>
+
+  <profiles>
+    <profile>
+      <id>subutai.release</id>
+      <properties>
+        <gpg.executable>gpg2</gpg.executable>
+        <gpg.passphrase>${pgp.key.passphrase}</gpg.passphrase>
+      </properties>
+    </profile>
+
+    <profile>
+      <id>subutai.git</id>
+      <properties>
+        <gpg.executable>gpg2</gpg.executable>
+        <gpg.passphrase>${gpg.key.passphrase}</gpg.passphrase>
+        <subutai.git.username>${user.name}</subutai.git.username>
+        <subutai.git.password>
+          *********************************
+        </subutai.git.password>
+      </properties>
+    </profile>
+  </profiles>
+
+  <activeProfiles>
+    <activeProfile>subutai.git</activeProfile>
+  </activeProfiles>
+</settings>
+```
