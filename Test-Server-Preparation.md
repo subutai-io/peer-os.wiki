@@ -21,16 +21,14 @@ Run '**nano**' and copy there the script below (Ctrl+C) and save it with the nam
 `#!/bin/bash`
  
 `#Don't forget to enable Vt-x in BIOS`
-
-``` 
-# Upgrade your system, add following to you sources and install snappy-tools to be able to build snaps
-add-apt-repository ppa:snappy-dev/tools -y
-echo "deb http://download.virtualbox.org/virtualbox/debian vivid contrib" >> /etc/apt/sources.list
-wget -q http://download.virtualbox.org/virtualbox/debian/oracle_vbox.asc -O- | sudo apt-key add -
-apt-get update && sudo apt-get upgrade -y
-apt-get install snappy-tools bzr -y
-```
-
+ 
+`# Upgrade your system, add following to you sources and install snappy-tools to be able to build snaps`
+`add-apt-repository ppa:snappy-dev/tools -y`
+`echo "deb http://download.virtualbox.org/virtualbox/debian vivid contrib" >> /etc/apt/sources.list`
+`wget -q http://download.virtualbox.org/virtualbox/debian/oracle_vbox.asc -O- | sudo apt-key add -`
+`apt-get update && sudo apt-get upgrade -y`
+`apt-get install snappy-tools bzr -y`
+ 
 `#Virtual Box installation steps`
  
 `apt-get install build-essential dkms unzip wget sshpass -y`
