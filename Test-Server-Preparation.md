@@ -72,7 +72,7 @@ VBoxManage modifyvm snappy --bridgeadapter `route -n | grep ^0.0.0.0 | awk '{pri
 
 `apt-get install git`
 
-Now lets clone **subo** repository and deploy one RH host
+Now lets clone **subos** repository and deploy one RH host
 
 Copy this script on your server, make it executable and run with '**./getRepo.sh**'. See instruction above for '**packages_install.sh/**'.
 ```bash
@@ -85,6 +85,13 @@ git pull
 ```
 
 **Deployment**
+
+On new server you don't have _~/.ssh_ dir. For create it, just run
+```
+ssh localhost
+```
+and answer 'yes' on question "Are you sure you want to continue connecting (yes/no)?"
+
 
 To create a RH you run this:
 
