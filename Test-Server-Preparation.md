@@ -86,7 +86,7 @@ git pull
 
 **Deployment**
 
-On new server you don't have _~/.ssh_ dir. For create it, just run
+On new server you don't have _~/.ssh_ dir. To create it, just run
 ```
 ssh localhost
 ```
