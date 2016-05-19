@@ -24,35 +24,22 @@ Run '**nano**' and copy there the script below (Ctrl+C) and save it with the nam
  
 # Upgrade your system, add following to you sources and install snappy-tools to be able to build snaps
 add-apt-repository ppa:snappy-dev/tools -y
-echo "deb http://download.virtualbox.org/virtualbox/debian vivid contrib" >> /etc/apt/sources.list
-wget -q http://download.virtualbox.org/virtualbox/debian/oracle_vbox.asc -O- | sudo apt-key add -
 apt-get update && sudo apt-get upgrade -y
 apt-get install snappy-tools bzr -y
  
-#Virtual Box installation steps
- 
+#Virtual Box installation steps 
 apt-get install build-essential dkms unzip wget sshpass -y
-apt-get install VirtualBox-4.3 -y
-usermod -aG vboxusers ubuntu #
-/etc/init.d/vboxdrv setup
-wget http://download.virtualbox.org/virtualbox/4.3.28/Oracle_VM_VirtualBox_Extension_Pack-4.3.28-100309.vbox-extpack
-VBoxManage extpack install Oracle_VM_VirtualBox_Extension_Pack-4.3.28-100309.vbox-extpack
- 
-# phpvirtualbox installation steps
- 
-apt-get install apache2 php5 php5-mysql libapache2-mod-php5 php-soap -y
-/etc/init.d/apache2 restart
-wget http://sourceforge.net/projects/phpvirtualbox/files/phpvirtualbox-4.3-3.zip
-unzip phpvirtualbox-4.3-3.zip
-mv phpvirtualbox-4.3-3 /var/www/html/phpvirtualbox
-cp /var/www/html/phpvirtualbox/config.php-example /var/www/html/phpvirtualbox/config.php
- 
-#User configuration steps
- 
-sed -i.bak 's/^\(var $username =\).*/\1 \"ubuntu\"; /' /var/www/html/phpvirtualbox/config.php
-sed -i.bak 's/^\(var $password =\).*/\1 \"ubuntu\"; /'  /var/www/html/phpvirtualbox/config.php
-echo "VBOXWEB_USER=ubuntu" > /etc/default/virtualbox
-/etc/init.d/vboxweb-service start
+
+echo "deb http://download.virtualbox.org/virtualbox/debian `lsb_release -cs` contrib" >> /etc/apt/sources.list.d/virtualbox.list
+wget -q https://www.virtualbox.org/download/oracle_vbox.asc -O- | sudo apt-key add -
+wget -q https://www.virtualbox.org/download/oracle_vbox_2016.asc -O- | sudo apt-key add -
+
+apt-get update
+apt-get install virtualbox-5.0 -y
+
+# Note: In this step - need manually accept license
+apt-get install virtualbox-ext-pack -y
+
 ```
 **Then execute**
 ```bash
@@ -65,12 +52,11 @@ sudo ./packages_install.sh
 ```bash
 wget "https://cdn.subut.ai:8338/kurjun/rest/file/get?name=snappy.ova" -O snappy.ova
 VBoxManage import snappy.ova
-VBoxManage modifyvm snappy --bridgeadapter `route -n | grep ^0.0.0.0 | awk '{print }'`
 ```
 
 **Install git:**
 
-`apt-get install git`
+`sudo apt-get install git -y`
 
 Now lets clone **subos** repository and deploy one RH host
 
@@ -86,11 +72,11 @@ git pull
 
 **Deployment**
 
-On new server you don't have _~/.ssh_ dir. To create it, just run
+Create ssh-key for your user:
+```bash
+ssh-keygen -t rsa
 ```
-ssh localhost
-```
-and answer 'yes' on question "Are you sure you want to continue connecting (yes/no)?"
+use default options _(just press Enter on questions)_
 
 
 To create a RH you run this:
