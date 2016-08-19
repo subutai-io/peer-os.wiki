@@ -1,4 +1,4 @@
-
+* [Glossary](https://github.com/subutai-io/base/wiki/Glossary)
 * [How it works](https://github.com/subutai-io/base/wiki/How-it-works)
 * [Building custom Subutai template](https://github.com/subutai-io/base/wiki/HOWTO:-Building-custom-Subutai-template)
 * [Release the Management Server](https://github.com/subutai-io/base/wiki/HOWTO:-Release-the-Management-Server)
