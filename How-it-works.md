@@ -1,8 +1,8 @@
-Subutai Social is:
+### Subutai Social is:
 * Data Center Management
 * Container cloud orchestration
 * Resource sharing and monetization
-* and more
+* and more...
 
 
 Subutai Social Console allows you to manage your own containerized data center easily.
@@ -14,4 +14,5 @@ Our [peer-2-peer networking](https://github.com/subutai-io/p2p) and [desktop tra
 You can use our handy [plugins](https://github.com/subutai-io/plugins) to manage clustered applications such as big-data products like Hadoop or Cassandra. 
 Moreover, you can peer your Subutai with another remote Subutai and use its resources or share yours with it.
 And, finally, the yummiest in the end, you can either sell your data center resources or buy someone's resources  via our [Subutai Social Hub](https://hub.subut.ai/) or share resources on free basis.
+
 Enjoy!
