@@ -13,7 +13,7 @@ Containers within an environment get connected to each other via an overlay [p2p
 Our [desktop tray app](https://github.com/subutai-io/tray) provides you with an easy ssh access to the internals of your environment.
 You can use our handy [plugins](https://github.com/subutai-io/plugins) to manage clustered applications such as big-data products like Hadoop or Cassandra. 
 Moreover, you can peer your Subutai with another remote Subutai and use its resources or share yours with it.
-And, finally, the yummiest in the end, you can either sell your data center resources or buy someone's resources  via our [Subutai Social Hub](https://hub.subut.ai/) or share resources on a free basis.
+And, finally, the yummiest in the end, you can sell your data center resources and buy someone's resources ( or share resources on a free basis ) via our [Subutai Social Hub](https://hub.subut.ai/).
 
 Get started with our [installers](https://subutai.io/installation.html) now.
 
