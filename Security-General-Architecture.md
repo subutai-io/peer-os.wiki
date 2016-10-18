@@ -24,13 +24,13 @@ _**Below diagram shows overall security arch. :**_
 ![](https://cloud.githubusercontent.com/assets/11713346/19467584/be43f7a0-9533-11e6-96c0-8e15afcec12e.png)
 
 Currently SS Security arch. contains following objects:
-User
-Peer
-Environment
-Container-Host
-Resource-Host
-Repository (Kurjun)
-Template
+1. User
+1. Peer
+1. Environment
+1. Container-Host
+1. Resource-Host
+1. Repository (Kurjun)
+1. Template
 
 Every user has (internal) UserDelegate object that delegates all the responsibilities of the User inside the SS system. All the object relations and ownership is handled by UserDelegate.     
 UserDelegate is only used inside the system. it's a hidden object and doesn't appear for external services. All external relationship is done via User and any relationship can be verified by the Users KeyPair.
