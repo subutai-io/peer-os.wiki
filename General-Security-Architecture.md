@@ -3,7 +3,8 @@ SS Console Security is based on an Object Oriented Security Model.
 
 ### Architecture
 
-* SS-Arhcitecture
+*** SS-Arhcitecture**
+
 The whole system is comprised of object entities owned by Users. Entities can have child elements and PGP Key Pairs.
 All entities are identified by PGP Key Pairs and entities have TRUST relations (between owners and child elements) using PGP Key signed relation documents. ROOT entities are Users.
 
@@ -66,7 +67,7 @@ header|claims|signature|Result
 Tokens in SS use HMAC-SHA256 algorithm to create token signatures and use single shared secret key both for signing and verification. (JWTs can be signed using a secret (with HMAC algorithm) or a public/private key pair using RSA.).
 Also HMAC-SHA can be replaced with any RSA keypairs. There can be used PGP-KeyPairs (SS object KeyPairs) to do Key Based authentication.
 
-* HUB and Subutai Commucations
+*** HUB and Subutai Commucations**
 
 Hub and SS can communicate with 2 ways. 
 1) Direct request from Hub to SS Web client. 
