@@ -2,11 +2,13 @@
 
 ### Security Modules
 
-No|OSGI Module|Description
---|-----------|-----------
-1|Identity-Manager|Identity management module. Manages login
-2 |Security-Manager| ...
-3 |Key-Server| ...
+No |OSGI Module|Description
+---|-----------|-----------
+1  | Identity-Manager| Manages system login, session and RBAC. 
+2  | Channel-Manager| Controls HTTP/HTTS tunnels 
+3  | Security-Manager| Contains services to 
+4  | Object-Relation-Manager| Manages relations between objects
+5  | Key-Server| PGP KeyServer. Stores and manages PGP Public keys. Available only for authorized access. 
 
 
 
