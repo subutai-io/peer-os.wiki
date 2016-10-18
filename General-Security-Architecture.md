@@ -71,9 +71,10 @@ Also HMAC-SHA can be replaced with any RSA keypairs. There can be used PGP-KeyPa
 
 
 Hub and SS can communicate with 2 ways:
+
 1. Direct request from Hub to SS Web client.
-1. SS Hub module requests to Hub, Hub communicates only with responses. 
---------------
+1. SS Hub module requests to Hub, Hub communicates only with responses.
+
 
 ![](https://cloud.githubusercontent.com/assets/11713346/19468993/39be5b08-953b-11e6-9861-fca4708a4c3f.png)
 
