@@ -1,6 +1,6 @@
 ### Introduction
 
-### Security Modules
+### Security Modules (Bundles)
 
 No |OSGI Module|Description
 ---|-----------|-----------
@@ -12,7 +12,16 @@ No |OSGI Module|Description
 
 ### Authentication and Authorization (RBAC)
 
-SS uses JAAS Module for authentication and authorization. Every service in the module assigned intercept (hook)
+SS uses JAAS Module for authentication and authorization.
+Identity manager module overrides Apache Karaf's default JAAS module, by implementing custom.
+Meaning, Karaf-Console and SS-Console use same identity management (users, roles).
+To override default Karaf JAAS module, OSGI-bundle configuration file should contain custom JAAS settings (OSGI.blueprint/context.xml)
+
+_OSGI config for JAAS:_
+
+![JAAS config](https://cloud.githubusercontent.com/assets/11713346/19511666/fe936a6c-9609-11e6-834c-5fd2cc7ac004.png)
+
+Every service in the bundle assigned intercept (hook)
 routines that controls access to the service. 
 
 ### API
