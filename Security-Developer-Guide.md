@@ -12,11 +12,12 @@ No |OSGI Module|Description
 5  | [key-server](https://github.com/subutai-io/base/tree/master/management/server/core/key-server)| PGP KeyServer. Stores and manages PGP Public keys. Server is not public and available only for authorized access. 
 ---
 ### Authentication and Authorization (RBAC)
+**a. JAAS LoginModule**
 
 SS uses **JAAS** Module for authentication and authorization.
 Identity manager module overrides Apache Karaf's default JAAS module, by implementing custom.
 Meaning, Karaf-Console and SS-Console use same identity management (users, roles).
-To override default Karaf JAAS module, OSGI-bundle [configuration file] should add custom JAAS settings.
+To override default Karaf JAAS module, OSGI-bundle [configuration file](https://github.com/subutai-io/base/blob/master/management/server/core/identity-manager/identity-manager-impl/src/main/resources/OSGI-INF/blueprint/context.xml) should add custom JAAS settings.
 [`SystemLoginModule`](https://github.com/subutai-io/base/blob/master/management/server/core/identity-manager/identity-manager-impl/src/main/java/io/subutai/core/identity/impl/jaas/SystemLoginModule.java) class overrides Karaf's login module.
 
 [_OSGI config for JAAS:_](https://github.com/subutai-io/base/blob/master/management/server/core/identity-manager/identity-manager-impl/src/main/resources/OSGI-INF/blueprint/context.xml)
@@ -25,6 +26,16 @@ To override default Karaf JAAS module, OSGI-bundle [configuration file] should a
 
 Every service in the bundle assigned intercept (hook)
 routines that controls access to the service. 
+
+**b. RBAC**
+
+_Identity entities:_
+
+No | Entity| Description 
+---|-------|------------
+1  | users| All system users (logins)
+2  | roles|
+3  | permissions| 
 
 ---
 ### API
