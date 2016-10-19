@@ -4,7 +4,7 @@
 
 No |OSGI Module|Description
 ---|-----------|-----------
-1  | identity-manager| Manages system login, sessions and RBAC. Main Module that controls overall system identity and access permissions.
+1  | identity-manager| Manages authentication and authorization, sessions and RBAC. Main Module that controls overall system identity and access permissions.
 2  | channel-manager| Controls HTTP/HTTS tunnels. Intercepts all incoming and outgoing requests, applies encryption, authorizes Web Tokens. 
 3  | security-Manager| Contains services and tools for message encryption/decryption, PGPKey management 
 4  | object-relation-manager| Manages relations between objects
