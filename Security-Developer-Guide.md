@@ -16,11 +16,10 @@ No |OSGI Module|Description
 SS uses **JAAS** Module for authentication and authorization.
 Identity manager module overrides Apache Karaf's default JAAS module, by implementing custom.
 Meaning, Karaf-Console and SS-Console use same identity management (users, roles).
-To override default Karaf JAAS module, OSGI-bundle configuration file should add custom JAAS settings (OSGI.blueprint/context.xml).
+To override default Karaf JAAS module, OSGI-bundle [configuration file] should add custom JAAS settings.
+[`SystemLoginModule`](https://github.com/subutai-io/base/blob/master/management/server/core/identity-manager/identity-manager-impl/src/main/java/io/subutai/core/identity/impl/jaas/SystemLoginModule.java) class overrides Karaf's login module.
 
- [`io.subutai.core.identity.impl.jaas.SystemLoginModule`](https://github.com/subutai-io/base/blob/master/management/server/core/identity-manager/identity-manager-impl/src/main/java/io/subutai/core/identity/impl/jaas/SystemLoginModule.java) class overrides Karaf's login module.
-
-_OSGI config for JAAS:_
+[_OSGI config for JAAS:_](https://github.com/subutai-io/base/blob/master/management/server/core/identity-manager/identity-manager-impl/src/main/resources/OSGI-INF/blueprint/context.xml)
 
 ![JAAS config](https://cloud.githubusercontent.com/assets/11713346/19513150/be6183fa-9610-11e6-9eb6-d2f92b8a9f18.png)
 
