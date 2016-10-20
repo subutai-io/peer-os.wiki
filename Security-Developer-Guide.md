@@ -1,7 +1,19 @@
 ### Introduction
 
 SS-Console is an OSGI based application, developed using Apache-Felix framework and deployed 
-into Apache-Karaf runtime.
+into Apache-Karaf runtime. SSL/TLS and PGP encryption is used to secure HTTP tunnels and data exchange.
+
+_Components and Version details:_
+
+No |Component|Version|Details
+---|---------|-------|-------
+1  |Felix|4.2.1|OSGI Framework
+2  |Karaf|3.0.5|OSGI Runtime  
+3  |Jetty|8.1.x|Web-Server  
+4  |Derby|10.12.1.1|Database
+5  |OpenJPA|2.3.0| JPA 2.0
+6  |BouncyCastle|1.52|Cryptography Library  
+
 
 (More details in [General Security Architecture](https://github.com/subutai-io/base/wiki/General-Security-Architecture)). 
 
@@ -22,7 +34,7 @@ No |OSGI Module|Description
 
 [Channel-manager](https://github.com/subutai-io/base/tree/master/management/server/core/channel-manager) and [Identity-manager](https://github.com/subutai-io/base/tree/master/management/server/core/identity-manager) are the main bundles that manage authentication and authorization.
 SS uses **JAAS** as LoginModule for the system (including Karaf-Console).
-Channel-Manager ([AccessControlInterceptor](https://github.com/subutai-io/base/blob/master/management/server/core/channel-manager/channel-manager-impl/src/main/java/io/subutai/core/channel/impl/interceptor/AccessControlInterceptor.java)) intercepts (catch) all incoming HTTP/HTTS requests, applies authn&authz and propagates it downstream (next services). 
+[Channel-Manager](https://github.com/subutai-io/base/tree/master/management/server/core/channel-manager) ([AccessControlInterceptor](https://github.com/subutai-io/base/blob/master/management/server/core/channel-manager/channel-manager-impl/src/main/java/io/subutai/core/channel/impl/interceptor/AccessControlInterceptor.java)) intercepts (catch) all incoming HTTP/HTTS requests, applies authn&authz and propagates it downstream (next services). 
 
 _Overall SS Authn&Authz diagramm:_
 
@@ -43,33 +55,33 @@ Every service in the bundle assigned intercept (hook)
 routines that controls access to the service. 
 
 * &nbsp;&nbsp;<u>**Authentication**</u>
+Service consumer or user can be authenticated in three ways:
+1. Username & Password
+1. JWToken
+1. PGPKey
 
-_Identity entities:_
+
+_Authentication entities:_
+
+_[a.UserEntity](https://github.com/subutai-io/base/blob/master/management/server/core/identity-manager/identity-manager-impl/src/main/java/io/subutai/core/identity/impl/model/UserEntity.java):_
 
 No |Field|Description|Details
 ---|-----|-----------|-------  
-1 |userName| Username
-2 |password| Password. Salted hash of the password.|
-3 |salt| Salt used for password hash|
-3 |securityKeyId| ID of the securityKey of the user.| 
-3 |trustLevel| The trust level of the user|
-3 |authId| Authentication ID used to authenticate user with PGPKeys 
+1 |userName| Username | ...
+2 |password| Password. Salted hash of the password. | ...
+3 |salt| Salt used for password hash | ...
+4 |securityKeyId| ID of the securityKey of the user.| ... 
+5 |trustLevel| The trust level of the user | ...
+6 |authId| Authentication ID used to authenticate user with PGPKeys | ...
+7 |...   | ... | ...
 
-_Identity entities:_
+_[b.UserTokenEntity](https://github.com/subutai-io/base/blob/master/management/server/core/identity-manager/identity-manager-impl/src/main/java/io/subutai/core/identity/impl/model/UserTokenEntity.java):_
 
-No | Entity| Description 
----|-------|------------
-1  | users| All system users (logins)
-2  | roles|
-3  | permissions| 
+No |Field|Description|Details
+---|-----|-----------|-------  
+1 |tokenId| ID of the Token
+2 |secret| Secret key for HMAC|
+3 |type| Token type| Values: System, Regular
+4 |...   | ... | ...
 
----
-### API
-No | API| Description
-
----
-### Entity Relationship Diagramm (ERD)
-
-ERD
-
-
+* &nbsp;&nbsp;<u>**Authorization**</u>
