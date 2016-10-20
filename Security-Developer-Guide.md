@@ -51,9 +51,6 @@ To override default Karaf JAAS module, OSGI-bundle [configuration file](https://
 
 ![JAAS config](https://cloud.githubusercontent.com/assets/11713346/19513150/be6183fa-9610-11e6-9eb6-d2f92b8a9f18.png)
 
-Every service in the bundle assigned intercept (hook)
-routines that controls access to the service. 
-
 * &nbsp;&nbsp;<u>**Authentication**</u>
 
 Service consumer or user can be authenticated in three ways:
