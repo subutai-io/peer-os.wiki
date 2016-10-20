@@ -55,11 +55,14 @@ Every service in the bundle assigned intercept (hook)
 routines that controls access to the service. 
 
 * &nbsp;&nbsp;<u>**Authentication**</u>
+
 Service consumer or user can be authenticated in three ways:
+
 1. Username & Password
 1. JWToken
 1. PGPKey
 
+All HTTP requests are intercepted by "Channel-Manager", authenticated by JAAS LoginModule and propagated further.
 
 _Authentication entities:_
 
