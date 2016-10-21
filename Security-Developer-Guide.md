@@ -14,7 +14,6 @@ No |Component|Version|Details
 5  |OpenJPA|2.3.0| JPA 2.0
 6  |BouncyCastle|1.52|Cryptography Library  
 
-
 (More details in [General Security Architecture](https://github.com/subutai-io/base/wiki/General-Security-Architecture)). 
 
 ---
@@ -28,6 +27,11 @@ No |OSGI Module|Description
 3  | [security-Manager](https://github.com/subutai-io/base/tree/master/management/server/core/security-manager)| Contains services and tools for message encryption/decryption, PGPKey,x509 Certs management. Stores PGP private keys. 
 4  | [object-relation-manager](https://github.com/subutai-io/base/tree/master/management/server/core/object-relation-manager)| Manages relations between objects. (Object oriented Security)
 5  | [key-server](https://github.com/subutai-io/base/tree/master/management/server/core/key-server)| PGP KeyServer. Stores and manages PGP Public keys. Server is not public and available only for authorized access. 
+---
+
+### Entity Relationship Diagramm (ERD)
+
+![eRD](https://cloud.githubusercontent.com/assets/11713346/19588473/c494aef0-9787-11e6-86e7-534398450449.jpg)
 ---
 ### Authentication and Authorization (RBAC)
 * &nbsp;&nbsp;<u>**Overview**</u>
@@ -59,8 +63,6 @@ Service consumer or user can be authenticated in three ways:
 1. JWToken
 1. PGPKey
 
-All HTTP requests are intercepted by "Channel-Manager", authenticated by JAAS LoginModule and propagated further.
-
 _Authentication entities:_
 
 _[a.UserEntity](https://github.com/subutai-io/base/blob/master/management/server/core/identity-manager/identity-manager-impl/src/main/java/io/subutai/core/identity/impl/model/UserEntity.java):_
@@ -85,3 +87,6 @@ No |Field|Description|Details
 4 |...   | ... | ...
 
 * &nbsp;&nbsp;<u>**Authorization**</u>
+
+All HTTP requests are intercepted by "Channel-Manager", authenticated by JAAS LoginModule and propagated further.
+
