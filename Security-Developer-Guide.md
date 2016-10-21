@@ -1,9 +1,12 @@
 ### Table of Contents
 
-1. [Introduction](#Introduction)
-1. [Security Modules (Bundles)](#Security-Modules-(Bundles))
+1. [Introduction](#introduction)
+1. [Security Modules (Bundles)](#security-modules)
+1. [Entity Relationship Diagramm (ERD)](#entity-rd)
+1. [Authentication and Authorization (RBAC)](#role-based-ac)
+   1. Overview
 
-### Introduction
+### 1. Introduction <a name="introduction"></a>
 
 SS-Console is an OSGI based application, developed using Apache-Felix framework and deployed 
 into Apache-Karaf runtime. SSL/TLS and PGP encryption is used to secure HTTP tunnels and data exchange.
@@ -23,7 +26,7 @@ No |Component|Version|Details
 
 ---
 
-### Security Modules (Bundles)
+### 2. Security Modules (Bundles)<a name="security-modules"></a> 
 
 No |OSGI Module|Description
 ---|-----------|-----------
@@ -34,12 +37,12 @@ No |OSGI Module|Description
 5  | [key-server](https://github.com/subutai-io/base/tree/master/management/server/core/key-server)| PGP KeyServer. Stores and manages PGP Public keys. Server is not public and available only for authorized access. 
 ---
 
-### Entity Relationship Diagramm (ERD)
+### 3. Entity Relationship Diagramm (ERD)<a name="entity-rd"></a>
 
 ![eRD](https://cloud.githubusercontent.com/assets/11713346/19588473/c494aef0-9787-11e6-86e7-534398450449.jpg)
 ---
-### Authentication and Authorization (RBAC)
-* &nbsp;&nbsp;<u>**Overview**</u>
+### 4. Authentication and Authorization (RBAC) <a name="role-based-ac"></a>
+* &nbsp;&nbsp;<u>**4.1 Overview**</u> <a name="rbac-overview"></a>
 
 [Channel-manager](https://github.com/subutai-io/base/tree/master/management/server/core/channel-manager) and [Identity-manager](https://github.com/subutai-io/base/tree/master/management/server/core/identity-manager) are the main bundles that manage authentication and authorization.
 SS uses **JAAS** as LoginModule for the system (including Karaf-Console).
@@ -49,7 +52,7 @@ _Overall SS Authn&Authz diagramm:_
 
 ![JAAS](https://cloud.githubusercontent.com/assets/11713346/19546251/ec0efcfc-96af-11e6-8c15-69c44f105c15.jpg)
 
-* &nbsp;&nbsp;<u>**JAAS LoginModule**</u>
+* &nbsp;&nbsp;<u>**4.2 JAAS LoginModule**</u> <a name="rbac-jaas"></a>
 
 [Identity-manager](https://github.com/subutai-io/base/tree/master/management/server/core/identity-manager) bundle overrides Apache Karaf's default JAAS module, by implementing custom.
 That is, Karaf-Console and SS-Console use same identity management (users, roles).
@@ -60,7 +63,7 @@ To override default Karaf JAAS module, OSGI-bundle [configuration file](https://
 
 ![JAAS config](https://cloud.githubusercontent.com/assets/11713346/19513150/be6183fa-9610-11e6-9eb6-d2f92b8a9f18.png)
 
-* &nbsp;&nbsp;<u>**Authentication**</u>
+* &nbsp;&nbsp;<u>**4.3 Authentication**</u><a name="rbac-authn"></a>
 
 Service consumer or user can be authenticated in three ways:
 
@@ -91,7 +94,7 @@ No |Field|Description|Details
 3 |type| Token type| Values: System, Regular
 4 |...   | ... | ...
 
-* &nbsp;&nbsp;<u>**Authorization**</u>
+* &nbsp;&nbsp;<u>**Authorization**</u><a name="rbac-authz"></a>
 
 All HTTP requests are intercepted by "Channel-Manager", authenticated by JAAS LoginModule and propagated further.
 
