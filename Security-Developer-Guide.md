@@ -1,7 +1,7 @@
 ### Table of Contents
 
 1. [Introduction](#Introduction)
-1. [Security Modules (Bundles)](###2. Security Modules (Bundles))
+1. [Security Modules (Bundles)](#Security-Modules-(Bundles))
 
 ### Introduction
 
@@ -23,7 +23,7 @@ No |Component|Version|Details
 
 ---
 
-### 2. Security Modules (Bundles)
+### Security Modules (Bundles)
 
 No |OSGI Module|Description
 ---|-----------|-----------
