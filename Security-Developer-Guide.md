@@ -8,6 +8,7 @@
  1. [JAAS LoginModule](#rbac-jaas)
  1. [Authentication](#rbac-authn)
  1. [Authorization](#rbac-authz)
+1. [REST API](#rest-api)
 
 ---
 
@@ -16,7 +17,7 @@
 SS-Console is an OSGI based application, developed using Apache-Felix framework and deployed 
 into Apache-Karaf runtime. SSL/TLS and PGP encryption is used to secure HTTP tunnels and data exchange.
 
-_Components and Version details:_
+_Component and features details:_
 
 No |Component|Version|Details
 ---|---------|-------|-------
@@ -76,6 +77,8 @@ Service consumer or user can be authenticated in three ways:
 1. JWToken
 1. PGPKey
 
+AuthID field (in a UserEntity) is used to for PGP authentication. All authentication items have valid date.
+
 _Authentication entities:_
 
 _[a.UserEntity](https://github.com/subutai-io/base/blob/master/management/server/core/identity-manager/identity-manager-impl/src/main/java/io/subutai/core/identity/impl/model/UserEntity.java):_
@@ -102,4 +105,6 @@ No |Field|Description|Details
 * &nbsp;&nbsp;<u>**Authorization**</u><a name="rbac-authz"></a>
 
 All HTTP requests are intercepted by "Channel-Manager", authenticated by JAAS LoginModule and propagated further.
+
+![Secure Service](https://cloud.githubusercontent.com/assets/11713346/19597277/73656190-97b5-11e6-8aab-6b8f40d97eb5.png)
 
