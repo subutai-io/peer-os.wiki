@@ -1,9 +1,9 @@
 ### Table of Contents
 
-1. [Introduction](#1. Introduction)
+1. [Introduction](#Introduction)
 1. [Security Modules (Bundles)](###2. Security Modules (Bundles))
 
-### 1.Introduction
+### Introduction
 
 SS-Console is an OSGI based application, developed using Apache-Felix framework and deployed 
 into Apache-Karaf runtime. SSL/TLS and PGP encryption is used to secure HTTP tunnels and data exchange.
