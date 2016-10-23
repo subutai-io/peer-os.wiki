@@ -3,7 +3,10 @@ Subutai Social uses an object oriented security model.
 
 ### Subutai Social Security Architecture
 
-The whole system is comprised of entities owned by users. Entities can have child elements and PGP Key Pairs.
+The whole system is comprised of entities owned by users. 
+
+(AOK: below is confusing .. you say can have, then next sentence that each does have a key pair: which is it?)
+Entities can have child elements and PGP key pairs.
 All entities are identified by PGP Key Pairs and entities have TRUST relations (between owners and child elements) using PGP Key signed relation documents. ROOT entities are Users. (AOK: this is confusing - does every entity have a pgp key pair?)
 
 _**The diagram below shows the high level (general) architecture of the Subutai Social Console:**_
@@ -11,7 +14,7 @@ _**The diagram below shows the high level (general) architecture of the Subutai 
 ![Architecture](https://cloud.githubusercontent.com/assets/11713346/19467197/aeebf7e6-9531-11e6-977d-1d56ec9ac2df.png)
 
 
-Diagram shows that all the services are not dependent on any client and services can call another service to handle some user operations. So, How we secure the system and when Object-Oriented-Security comes in?!
+Diagram shows that all the services are not dependent on any client and services can call another service to handle some user operations. So how do we secure the system and when Object-Oriented-Security comes in?!
  
 Subutai Social security, has three main actor roles:
 
