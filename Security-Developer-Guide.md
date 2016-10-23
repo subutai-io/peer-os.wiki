@@ -14,8 +14,8 @@
 
 ### 1. Introduction <a name="introduction"></a>
 
-SS-Console is an OSGI based application, developed using Apache-Felix framework and deployed 
-into Apache-Karaf runtime. SSL/TLS and PGP encryption is used to secure HTTP tunnels and data exchange.
+The SS-Console is an OSGI based application developed using the Apache-Felix framework and deployed 
+into the Apache-Karaf runtime. SSL/TLS and PGP encryption is used to secure HTTP tunnels and data exchange.
 
 _Component and features details:_
 
@@ -60,9 +60,10 @@ _Overall SS Authn&Authz diagramm:_
 
 * &nbsp;&nbsp;<u>**4.2 JAAS LoginModule**</u> <a name="rbac-jaas"></a>
 
-[Identity-manager](https://github.com/subutai-io/base/tree/master/management/server/core/identity-manager) bundle overrides Apache Karaf's default JAAS module, by implementing custom.
-That is, Karaf-Console and SS-Console use same identity management (users, roles).
-To override default Karaf JAAS module, OSGI-bundle [configuration file](https://github.com/subutai-io/base/blob/master/management/server/core/identity-manager/identity-manager-impl/src/main/resources/OSGI-INF/blueprint/context.xml) should add custom JAAS settings.
+[Identity-manager](https://github.com/subutai-io/base/tree/master/management/server/core/identity-manager) bundle overrides Apache Karaf's default JAAS module: implements a custom JAAS module. This makes it so the Karaf-Console and the SS-Console use the same identity management (users, roles) configuration.
+
+(AOK: sentence below does not make sense)
+To override the default Karaf JAAS module, OSGI-bundle [configuration file](https://github.com/subutai-io/base/blob/master/management/server/core/identity-manager/identity-manager-impl/src/main/resources/OSGI-INF/blueprint/context.xml) should add custom JAAS settings.
 [`SystemLoginModule`](https://github.com/subutai-io/base/blob/master/management/server/core/identity-manager/identity-manager-impl/src/main/java/io/subutai/core/identity/impl/jaas/SystemLoginModule.java) class overrides Karaf's login module.
 
 [_OSGI config for JAAS:_](https://github.com/subutai-io/base/blob/master/management/server/core/identity-manager/identity-manager-impl/src/main/resources/OSGI-INF/blueprint/context.xml)
@@ -74,10 +75,10 @@ To override default Karaf JAAS module, OSGI-bundle [configuration file](https://
 Service consumer or user can be authenticated in three ways:
 
 1. Username & Password
-1. JWToken
-1. PGPKey
+2. JWToken
+3. PGPKey
 
-AuthID field (in a UserEntity) is used to for PGP authentication. All authentication items have valid date.
+The AuthID field (in a UserEntity) is used for PGP authentication. All authentication items have valid date. (AOK: meaning they can expire?)
 
 _Authentication entities:_
 
