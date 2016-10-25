@@ -105,8 +105,9 @@ No |Field|Description|Details
 
 * &nbsp;&nbsp;<u>**Authorization**</u><a name="rbac-authz"></a>
 
-All HTTP requests are intercepted by "Channel-Manager", authenticated by JAAS LoginModule and propagated further.
+All HTTP requests are intercepted by "Channel-Manager", authenticated by JAAS LoginModule and propagated further. All services are annotated with below permissions:
 
+_Service annotation:_
 ![Secure Service](https://cloud.githubusercontent.com/assets/11713346/19597277/73656190-97b5-11e6-8aab-6b8f40d97eb5.png)
 
 
