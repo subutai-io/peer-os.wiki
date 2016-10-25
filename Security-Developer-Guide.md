@@ -109,3 +109,13 @@ All HTTP requests are intercepted by "Channel-Manager", authenticated by JAAS Lo
 
 ![Secure Service](https://cloud.githubusercontent.com/assets/11713346/19597277/73656190-97b5-11e6-8aab-6b8f40d97eb5.png)
 
+
+No |Permission|Description|Details
+---|-----|-----------|-------  
+1 |Identity-Management| ID of the Token
+2 |Peer-Management| ID of the Token
+3 |Environment-Management| ID of the Token
+4 |Resource-Management| ID of the Token
+5 |Karaf-Server-Administration| ID of the Token
+6 |System-Management| ID of the Token
+7 |Identity-Management| ID of the Token
