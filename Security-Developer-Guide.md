@@ -106,17 +106,18 @@ No |Field|Description|Details
 * &nbsp;&nbsp;<u>**Authorization**</u><a name="rbac-authz"></a>
 
 All HTTP requests are intercepted by "Channel-Manager", authenticated by JAAS LoginModule and propagated further. All services are annotated with below permissions:
-
+Example, Identity-Manager|Write, allows only for users who have , Identity-Management write permission.
 _Service annotation:_
 ![Secure Service](https://cloud.githubusercontent.com/assets/11713346/19597277/73656190-97b5-11e6-8aab-6b8f40d97eb5.png)
 
 
 No |Permission|Description|Details
 ---|-----|-----------|-------  
-1 |Identity-Management| ID of the Token
-2 |Peer-Management| ID of the Token
-3 |Environment-Management| ID of the Token
-4 |Resource-Management| ID of the Token
-5 |Karaf-Server-Administration| ID of the Token
-6 |System-Management| ID of the Token
-7 |Identity-Management| ID of the Token
+1 |Identity-Management| User/Role managemnt
+2 |Peer-Management| Peer relation permissions
+3 |Environment-Management| Environment management (all LXC container related permissions)
+4 |Resource-Management| Resource host management
+5 |Template-Management| Kurjun (GORJUN) permissions, that allows template management.
+6 |Karaf-Server-Administration| Karaf Server administration/manager
+7 |System-Management| Overal SS and Karaf settings
+
