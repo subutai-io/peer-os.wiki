@@ -32,6 +32,8 @@ and check the checkbox , click "Save" item.
  
 Now here, everything is almost done, all you need to do is set your IP:    
                
-Follow this link if you are a Linux user  
-and  
+[Follow this if you are a Linux user](https://github.com/subutai-io/base/wiki/Environment-application's-web-interface---Linux-users)  
+
+and   
+
 [Follow this if you are a Windows user](https://github.com/subutai-io/base/wiki/Environment-application's-web-interface---Windows-users)
