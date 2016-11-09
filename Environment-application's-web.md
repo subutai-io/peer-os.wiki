@@ -34,4 +34,4 @@ Now here, everything is almost done, all you need to do is set your IP:
                
 Follow this link if you are a Linux user  
 and  
-Follow this link if you a Windows user 
+[Follow this if you are a Windows user](https://github.com/subutai-io/base/wiki/Environment-application's-web-interface---Windows-users)
