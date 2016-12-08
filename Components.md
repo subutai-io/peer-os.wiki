@@ -4,4 +4,4 @@
 * **P2P** - For intra-environment connectivity between containers we use our home-grown [P2P Cloud](https://github.com/subutai-io/p2p)
 * **Tray** - Tray is a convenient desktop application for working with Hub and SS. See [Tray](https://github.com/subutai-io/tray)
 * **E2E plugin** - is a browser [plugin](https://github.com/subutai-io/browsers) for making PGP based authentication and encryption to work with SS very easy
-* **Hub** - is a central place where users can buy, sell or utilize peers. Visit [Hub](hub.subut.ai)
+* **Hub** - is a central place where users can buy, sell or utilize peers. Visit [Hub](https://hub.subut.ai)
