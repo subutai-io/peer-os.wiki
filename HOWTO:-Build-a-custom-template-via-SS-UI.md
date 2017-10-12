@@ -2,20 +2,23 @@
 
 This document describes steps that should be performed to build a custom Subutai template based on Ubuntu 16.04 image using Subutai Console. _For admins we recommend this manual for creating custom templates: https://github.com/subutai-io/base/wiki/HOWTO:-Building-custom-Subutai-template_ 
 
+#### Prerequisites
+In order to be able to create a custom template, you must make sure that you set your PGP key in the **User Identity -> Account settings** section. The same key must be registered on Hub in **User Settings** area!
+
 #### Create subutai environment
-In order to be able to create a custom template, you need to choose a parent template from the list of available templates and create a single container environment out of it:
+To create a custom template, you need to choose a parent template from the list of available templates and create a single container environment out of it:
 
-1. In Environment > Environments section select a parent template in the list on the right side bar (in our case it is Ubuntu16).
+1. In **Environment > Environments** section select a parent template in the list on the right side bar (in our case it is Ubuntu16).
 
-2. Click on it, its icon should be placed on the Environment Design area.
+2. Click on it, its icon should be placed on the environment design area.
 
 3. Click "Apply" button and enter the name of a future environment, then click "Build" button. 
 
-4. When environment is built, click on its name in the table below the Design area to move to Containers section.
+4. When environment is built, click on its name in the table below the design area to move to **Environment -> Containers** section.
 
 5. Next to the container under "Options" category select "Create template" option, a template creation dialog should pop up.
 
 6. In the dialog, you can enter the name of a future template and optionally make it **private**. Click "Create" button.
 The operation will take some time.
 
-7. Close the dialog upon template creation, and go to Environment -> Environments section. You may have to refresh the page to see your template in the templates list on the right side bar under category "Own".
+7. Close the dialog upon template creation, and go to **Environment -> Environments** section. You may have to refresh the page to see your template in the templates list on the right side bar under category "Own".
