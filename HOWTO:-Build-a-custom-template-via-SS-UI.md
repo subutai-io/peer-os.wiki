@@ -3,7 +3,7 @@
 This document describes steps that should be performed to build a custom Subutai template based on Ubuntu 16.04 image using Subutai Console. _For admins we recommend this manual for creating custom templates: https://github.com/subutai-io/base/wiki/HOWTO:-Building-custom-Subutai-template_ 
 
 #### Prerequisites
-In order to be able to create a custom template, you must make sure that you set your PGP key in the **User Identity -> Account settings** section. The same key must be registered on Hub in **User Settings** area!
+In order to be able to create a custom template, you must make sure that you set your PGP key in the **User Identity -> Account settings** section. The **same** key must be registered on Hub in **User Settings** area!
 
 #### Create subutai environment
 To create a custom template, you need to choose a parent template from the list of available templates and create a single container environment out of it:
