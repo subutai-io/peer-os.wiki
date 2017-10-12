@@ -16,9 +16,11 @@ To create a custom template, you need to choose a parent template from the list 
 
 4. When environment is built, click on its name in the table below the design area to move to **Environment -> Containers** section.
 
-5. Next to the container under "Options" category select "Create template" option, a template creation dialog should pop up.
+5. You can access container via SS Console by clicking on the container name, or using our Tray (link to tray wiki TODO) application. Then you can install required software and perform necessary configuration inside the container.
 
-6. In the dialog, you can enter the name of a future template and optionally make it **private**. Click "Create" button.
+6. Go brack to **Containers** section and select our environment, its single container shold be displayed. Next to the container under "Options" category select "Create template" option, a template creation dialog should pop up.
+
+7. In the dialog, you can enter the name of a future template and optionally make it **private**. Click "Create" button.
 The operation will take some time.
 
-7. Close the dialog upon template creation, and go to **Environment -> Environments** section. You may have to refresh the page to see your template in the templates list on the right side bar under category "Own".
+8. Close the dialog upon template creation, and go to **Environment -> Environments** section. You may have to refresh the page to see your template in the templates list on the right side bar under category "Own".
