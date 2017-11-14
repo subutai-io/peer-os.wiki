@@ -1,1 +1,1 @@
-Remote desktop capability with Subutai containers
+> This research is based on issue #1878, which is oriented to provide Remote Desktop Client for Subutai users
