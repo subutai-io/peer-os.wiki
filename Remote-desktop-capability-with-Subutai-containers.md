@@ -2,3 +2,7 @@
 
 Research: https://en.wikipedia.org/wiki/Comparison_of_remote_desktop_software 
 1. X2Go ( [website](http://x2go.org) ) 
+
+Test result: 
+1) Worked on the physical machine, where Ubuntu 16 and Mate desktop installed.
+2) ERROR thrown when X2Go server was installed inside LXC container with Ubuntu 16 and Mate desktop: **_Connection failed. mesg: ttyname failed: Inappropriate ioctl for device _**
