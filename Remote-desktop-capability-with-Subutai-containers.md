@@ -14,7 +14,9 @@ Test result:
 - Client fully works on Linux, OS X, and on Windows
 
 **2. Guacamole** 
-
+- Open source
+- Weights more (more dependencies)
+- HTML5 Client (via browser)
 **3. Xpra**
 - Open source
 - Client and Server works on Linux, OS X, and Windows
