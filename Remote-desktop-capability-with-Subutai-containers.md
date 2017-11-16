@@ -3,7 +3,7 @@
 Discussion issue: https://github.com/subutai-io/base/issues/2124
 
 Research: https://en.wikipedia.org/wiki/Comparison_of_remote_desktop_software 
-1. X2Go ( [website](http://x2go.org) ) 
+**1. X2Go** ( [website](http://x2go.org) ) 
 
 Test result: 
 1) Worked on the physical machine, where Ubuntu 16 and Mate desktop installed.
@@ -13,9 +13,11 @@ Test result:
 - Server is light and works only on Linux hosts
 - Client fully works on Linux, OS X, and on Windows
 
-2. Guacamole
-3. Xpra
+**2. Guacamole**
+**3. Xpra**
 - Open source
 - Client and Server works on Linux, OS X, and Windows
+
+***
 
 - Very bad documentation
