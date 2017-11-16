@@ -13,7 +13,8 @@ Test result:
 - Server is light and works only on Linux hosts
 - Client fully works on Linux, OS X, and on Windows
 
-**2. Guacamole**
+**2. Guacamole** 
+
 **3. Xpra**
 - Open source
 - Client and Server works on Linux, OS X, and Windows
