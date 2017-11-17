@@ -6,7 +6,7 @@ Subutai users can have desktop applications running on Subutai containers. For t
 
 ### System design
 
-**Functionalities: **
+**Functionalities:**
 * EZ-Desktop button for Subutai Tray
 * EZ-Desktop button for Subutai Console (via Tray)
 * EZ-Desktop button for Subutai Hub (via Tray)
