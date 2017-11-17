@@ -22,7 +22,6 @@ Test result:
 **3. Xpra**
 - Open source
 - Client and Server works on Linux, OS X, and Windows
-
-***
-
 - Very bad documentation
+
+**4. Xrdp**
