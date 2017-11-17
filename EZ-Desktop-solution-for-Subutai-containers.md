@@ -18,10 +18,19 @@ Subutai users can have desktop applications running on Subutai containers. For t
 
 ### How EZ-Desktop works in Subutai Console
 
+* 
+*
+
 ***
 
 ### How EZ-Desktop works in Subutai Hub
 
+*
+*
+
 ***
 
 ### How EZ-Desktop works in Subutai Tray
+
+*
+*
