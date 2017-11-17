@@ -15,3 +15,12 @@ Subutai users can have desktop applications running on Subutai containers. For t
 * EZ-Desktop button for Subutai Console (via Tray)
 * EZ-Desktop button for Subutai Hub (via Tray)
 
+### How EZ-Desktop works in Subutai Console
+
+***
+
+### How EZ-Desktop works in Subutai Hub
+
+***
+
+### How EZ-Desktop works in Subutai Tray
