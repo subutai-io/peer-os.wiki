@@ -18,20 +18,20 @@ Subutai users can have desktop applications running on Subutai containers. For t
 
 ### How EZ-Desktop works in Subutai Console
 
-* 
-*
+* Subutai Console while providing container info to Hub, will add new fields like **desktop** info. 
 
 ***
 
 ### How EZ-Desktop works in Subutai Hub
 
 Useful links (tempo.): https://wiki.x2go.org/doku.php/wiki:advanced:x2goplugin (Browser plugin)
-*
-*
+* Will have info about containers, In the new feature, Hub will have info about Desktop interface, running inside the container. 
+* Tray and any other clients will get info from Hub
+* Will have Ez-Desktop button, which will depend on Tray
 
 ***
 
 ### How EZ-Desktop works in Subutai Tray
 
-*
-*
+* By default install X2Go client to client's machine
+* If any supported Desktop apps run inside Subutai containers, Tray will enable Ez-Desktop button, which will launch X2Go client with ready parameters (IP address, SSH key) 
