@@ -35,3 +35,5 @@ Useful links (tempo.): https://wiki.x2go.org/doku.php/wiki:advanced:x2goplugin (
 
 * By default install X2Go client to client's machine
 * If any supported Desktop interfaces run inside Subutai containers, Tray will enable Ez-Desktop button, which will launch X2Go client with ready parameters (IP address, SSH key) 
+
+links: https://code.x2go.org/doc/x2goclient/man/man1/x2goclient.1.html
