@@ -12,4 +12,8 @@ The Subutai Management Console exposes REST APIs that can be used to achieve aut
 Automating
 ----------
 
-To automate this process you need to get the PGP fingerprint of the RH. At the present moment, there seems to be no way other than SSH'ing into the RH to extract this information. 
+To automate this process you need to get the PGP fingerprint of the RH. At the present moment, there seems to be no way other than SSH'ing into the RH to extract this information. For the time being we'll work around the lack of a REST API for this on the RH but I filed this issue:
+
+https://github.com/subutai-io/agent/issues/215
+
+Presume we extract the UUID which is the PGP fingerprint for now.
