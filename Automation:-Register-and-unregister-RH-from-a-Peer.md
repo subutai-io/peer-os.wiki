@@ -8,3 +8,8 @@ The Subutai Management Console exposes REST APIs that can be used to achieve aut
 * `GET https://$ip:8443/rest/v1/registration/requests` - lists the UUIDs of RHs on discovered via SSDP on the LAN
 * `POST https://$ip:8443/rest/v1/registration/requests/{id}/approve` - approves the registration of a RH to join the peer using the UUID (PGP fingerprint) of the RH
 * `POST https://ip:8443//rest/v1/registration/requests/{id}/remove` - removes the registration, unregisters, a RH to leave the peer using the UUID (PGP fingerprint) of the RH
+
+Automating
+----------
+
+To automate this process you need to get the PGP fingerprint of the RH. At the present moment, there seems to be no way other than SSH'ing into the RH to extract this information. 
