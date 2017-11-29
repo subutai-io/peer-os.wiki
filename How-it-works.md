@@ -15,6 +15,6 @@ You can use our handy [plugins](https://github.com/subutai-io/plugins) to manage
 Moreover, you can peer your Subutai with another remote Subutai and use its resources or share yours with it.
 And, finally, the yummiest in the end, you can sell your data center resources and buy someone's resources ( or share resources on a free basis ) via our [Subutai Social Hub](https://hub.subut.ai/).
 
-Get started with our [installers](https://subutai.io/installation.html) now.
+[Get started](https://subutai.io/install/index.html) now.
 
 Enjoy!
