@@ -7,7 +7,8 @@ Added REST endpoints for creating environment and modifying it:
 
 1) Create environment: 
 `POST /rest/v1/environments `
-```{
+```
+{
   "name": "my-awesome-environment",
   "sshKey": "place-your-ssh-key-here",
   "placement": {
@@ -25,7 +26,8 @@ Added REST endpoints for creating environment and modifying it:
 }
 ```
 simplified version for local peer only (_local peer and management host are used by default, template is looked up by name among **verified** templates only_):
-```{
+```
+{
   "name": "my-awesome-environment",
   "placement": {
     "local": [
@@ -39,7 +41,8 @@ simplified version for local peer only (_local peer and management host are used
 ```
 2) Modify environment: add 1 container to existing environment
 `PUT /rest/v1/environments/{environment-id} `
-```{
+```
+{
   "placement": {
     "local": [
       {
