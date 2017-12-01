@@ -56,3 +56,9 @@ simplified version for local peer only (_local peer and management host are used
 
 3) List environments
 `GET /rest/v1/environments/`
+
+4) Destroy environment
+`DELETE /rest/v1/environments/{environment-id}`
+
+5) Destroy container
+`DELETE /rest/v1/environments/containers/{container-id}`
