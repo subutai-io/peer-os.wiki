@@ -50,3 +50,6 @@ simplified version for local peer only (_local peer and management host are used
   }
 }
 ```
+
+3) List environments
+`GET /rest/v1/environments/`
