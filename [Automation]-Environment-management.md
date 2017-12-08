@@ -3,7 +3,10 @@ Multiple environments can be erected, destroyed and modified on a peer
 REST API
 --------
 
-Added REST endpoints for creating environment and modifying it:
+0) Authentication:
+`POST /login` ( x-www-form-urlencoded params):
+
+`username` and `password`
 
 1) Create environment: 
 `POST /rest/v1/environments `
