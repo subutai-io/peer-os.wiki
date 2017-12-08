@@ -107,7 +107,7 @@ definitions:
         type: array
         items:
           type: string
-        description: custom tags assigned to containers
+        description: custom tags assigned to container
 
   Error:
     type: object
