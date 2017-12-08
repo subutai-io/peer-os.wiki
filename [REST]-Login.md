@@ -8,8 +8,6 @@ host: localhost:9999
 schemes:
   - https
 basePath: /
-produces:
-  - text/plain
 paths:
   /login:
     post:
