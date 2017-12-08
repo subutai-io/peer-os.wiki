@@ -1,3 +1,4 @@
+```yaml
 swagger: '2.0'
 info:
   title: COnsole API
@@ -60,3 +61,4 @@ definitions:
     properties:
       error:
         type: string
+```
