@@ -1,7 +1,7 @@
 ```yaml
 swagger: '2.0'
 info:
-  title: COnsole API
+  title: Console API
   description: Subutai Console API
   version: "1.0.0"
 host: localhost:9999
