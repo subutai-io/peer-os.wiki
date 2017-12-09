@@ -8,7 +8,7 @@ REST API
 
 `username` and `password`
 
-1) Create environment: 
+1) (TO BE SIMPLIFIED!!!) Create environment: 
 `POST /rest/v1/environments `
 ```
 {
@@ -42,7 +42,7 @@ simplified version for local peer only (_local peer and management host are used
   }
 }
 ```
-2) Modify environment: add 1 container to existing environment
+2) (TO BE SIMPLIFIED!!!) Modify environment: add 1 container to existing environment
 `PUT /rest/v1/environments/{environment-id} `
 ```
 {
