@@ -10,6 +10,9 @@ REST API
 
 1) Create environment: 
 `POST /rest/v1/environments `
+
+Form parameter `topology`:
+
 ```
 {
   "name": "my-awesome-environment",
@@ -41,6 +44,9 @@ simplified version for local peer only (_local peer and management host are used
 ```
 2) Modify environment: add 1 container to existing environment
 `PUT /rest/v1/environments/{environment-id} `
+
+Form parameter `topology`:
+
 ```
 {
   "nodes": [
