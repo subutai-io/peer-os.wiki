@@ -8,52 +8,47 @@ REST API
 
 `username` and `password`
 
-1) (TO BE SIMPLIFIED!!!) Create environment: 
+1) Create environment: 
 `POST /rest/v1/environments `
 ```
 {
   "name": "my-awesome-environment",
   "sshKey": "place-your-ssh-key-here",
-  "placement": {
-    "place-peer-id-here": [
+  "nodes": [
       {
-        "name": "my-awesome-container",
+        "hostname": "my-awesome-container",
         "quota": {
           "containerSize": "TINY"
         },
-        "hostId": "place-rh-id-here",
-        "templateId": "place-template-id-here"
+        "templateId": "place-template-id-here",
+        "resourceHostId": "place-rh-id-here",
+        "peerId": "place-peer-id-here" 
       }
     ]
-  }
 }
 ```
-simplified version for local peer only (_local peer and management host are used by default, template is looked up by name among **verified** templates only_):
+simplified version for local peer only (_local peer and management host are used by default, template is looked up by name among **verified** templates only, container size by default is TINY_):
 ```
 {
   "name": "my-awesome-environment",
-  "placement": {
-    "local": [
+  "nodes": [
       {
-        "name": "my-awesome-container",
-        "templateName": "ubuntu16"
+        "hostname": "my-awesome-container",
+        "templateName": "ubuntu16",
       }
     ]
-  }
 }
 ```
-2) (TO BE SIMPLIFIED!!!) Modify environment: add 1 container to existing environment
+2) Modify environment: add 1 container to existing environment
 `PUT /rest/v1/environments/{environment-id} `
 ```
 {
-  "placement": {
-    "local": [
+  "nodes": [
       {
-        "name": "my-awesome-container",
-        "templateName": "ubuntu16"
+        "hostname": "my-awesome-container",
+        "templateName": "ubuntu16",
       }
     ]
-  }
 }
 ```
 
