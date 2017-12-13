@@ -57,18 +57,21 @@ definitions:
       templateId:
         type: string
         required: false
-        description: Id of template to use for container cloning
+        description: Id of template to use for container cloning (if missing, templateName parameter is used)
       templateName:
         type: string
         required: false
         description: Name of template to use for container creation (if templateId is not specified, template is looked up by templateName among verified templates, so one of them must be present)
       peerId:
         type: string
-        description: Id of peer where container will be created
+        required: false
+        description: Id of peer where container will be created (if missing, local peer is assumed)
       resourceHostId:
         type: string
-        description: Id of resource host where container will be created
+        description: Id of resource host where container will be created (if missing, management host is assumed)
       quota:
+        required: false.
+        description: Container size (if missing, TINY size is assumed) 
         $ref: '#/definitions/ContainerQuota'
         
   ContainerQuota:
