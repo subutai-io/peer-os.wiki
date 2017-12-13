@@ -32,6 +32,36 @@ paths:
           schema:
             $ref: '#/definitions/Error'
 
+  /{environment-id}:
+    post:
+      summary: Grow Environment
+      description:
+        The endpoint allows to grow environment
+      tags:
+        - Environment
+        - Container
+      parameters:
+        - name: topology
+          in: body
+          description: environment modification request containing new nodes
+          required: true
+          schema:
+            $ref: '#/definitions/GrowEnvironmentRequest'
+
+        - name: environment-id
+          in: path
+          description: id of environment
+          required: true
+          type: string
+      responses:
+        202:
+          description: Http ACCEPTED status is returned in case environment modification started successfully
+        default:
+          description: Unexpected error
+          schema:
+            $ref: '#/definitions/Error'
+   
+
 definitions:
   CreateEnvironmentRequest:
     type: object
@@ -42,6 +72,15 @@ definitions:
       sshKey:
         type: string
         description: ssh key to add to each environment container
+      nodes:
+        type: array
+        description: Future environment containers
+        items:
+          $ref: '#/definitions/Node'
+
+  GrowEnvironmentRequest:
+    type: object
+    properties:
       nodes:
         type: array
         description: Future environment containers
