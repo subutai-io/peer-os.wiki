@@ -43,6 +43,7 @@ simplified version for local peer only (_local peer and management host are used
 }
 ```
 2) Modify environment: add 1 container to existing environment
+
 `PUT /rest/v1/environments/{environment-id} `
 
 Form parameter `topology`:
