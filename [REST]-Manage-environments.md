@@ -68,9 +68,10 @@ definitions:
         description: Id of peer where container will be created (if missing, local peer is assumed)
       resourceHostId:
         type: string
+        required: false
         description: Id of resource host where container will be created (if missing, management host is assumed)
       quota:
-        required: false.
+        required: false
         description: Container size (if missing, TINY size is assumed) 
         $ref: '#/definitions/ContainerQuota'
         
