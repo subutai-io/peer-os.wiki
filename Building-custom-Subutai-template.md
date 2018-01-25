@@ -82,3 +82,8 @@ INFO[2016-05-02 12:48:42] [nginx promoted]
 INFO[2016-05-02 12:48:45] [nginx exported to /var/snap/subutai/common/lxc/tmpdir/nginx-subutai-template_4.0.0_amd64.tar.gz] 
 # 
 ```
+
+<!--
+PARENT_PATH: /Guides
+ORIGIN: github
+-->
