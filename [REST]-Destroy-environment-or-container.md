@@ -62,3 +62,8 @@ definitions:
       error:
         type: string
 ```
+
+<!--
+PARENT_PATH: /REST API
+ORIGIN: github
+-->
