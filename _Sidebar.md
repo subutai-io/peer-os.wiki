@@ -36,7 +36,7 @@
 <details><summary><a href=https://github.com/subutai-io/base/wiki/User Guides><b>User Guides</b></a></summary>
    
    [Create Templates from CLI](https://github.com/subutai-io/base/wiki/Create-Templates-from-CLI)    
-   [Custom Templates from Console](https://github.com/subutai-io/base/wiki/Custom-Templates-from-Console)    
+   [Create Templates from Console](https://github.com/subutai-io/base/wiki/Create-Templates-from-Console)    
 </details>
 
 <details><summary><a href=https://github.com/subutai-io/base/wiki/Developer Guides><b>Developer Guides</b></a></summary>
