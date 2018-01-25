@@ -1,6 +1,6 @@
 ## Building a custom Subutai Template
 
-This document describes steps that should be performed to build a custom Subutai template based on Ubuntu 16.04 image using Subutai Console. _For admins we recommend this manual for creating custom templates: https://github.com/subutai-io/base/wiki/HOWTO:-Building-custom-Subutai-template_ 
+This document describes steps that should be performed to build a custom Subutai template based on the Debian Stretch image using the Subutai Console. _Power users or admins may prefer the [Custom Templates with Subutai-CLI](https://github.com/subutai-io/base/wiki/Custom-Templates-with-Subutai-CLI) guide._ 
 
 #### Prerequisites
 In order to be able to create a custom template, you must make sure that you set your PGP key in the **User Identity -> Account settings** section. The **same** key must be registered on Hub in **User Settings** area! Use Subutai E2E browser plugin for this (https://subutai.io/ss-e2e-plugin.html).
@@ -26,6 +26,6 @@ The operation will take some time.
 8. Close the dialog upon template creation, and go to **Environment -> Environments** section. You may have to refresh the page to see your template in the templates list on the right side bar under category "Own".
 
 <!--
-PARENT_PATH: /Guides
+PARENT_PATH: /User Guides
 ORIGIN: github
 -->
