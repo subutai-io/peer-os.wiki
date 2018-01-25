@@ -67,3 +67,8 @@ Form parameter `topology`:
 
 5) Destroy container
 `DELETE /rest/v1/environments/containers/{container-id}`
+
+<!--
+PARENT_PATH: /Automation
+ORIGIN: github
+-->
