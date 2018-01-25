@@ -24,3 +24,8 @@ To create a custom template, you need to choose a parent template from the list 
 The operation will take some time.
 
 8. Close the dialog upon template creation, and go to **Environment -> Environments** section. You may have to refresh the page to see your template in the templates list on the right side bar under category "Own".
+
+<!--
+PARENT_PATH: /Guides
+ORIGIN: github
+-->
