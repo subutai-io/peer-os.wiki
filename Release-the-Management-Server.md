@@ -78,3 +78,8 @@ NOTE: We use dev instead of develop as the name of the development integration b
 5. Execute `mvn -DsubutaiRelease release:perform`
 6. Check the [OSSRH Nexus Repository](https://oss.sonatype.org/#nexus-search;quick~subutai)
 7. Merge back to dev, then to master.
+
+<!--
+PARENT_PATH: /Developer Guides
+ORIGIN: github
+-->
