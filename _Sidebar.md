@@ -33,10 +33,10 @@
    [Test Server Preparation](https://github.com/subutai-io/base/wiki/Test-Server-Preparation)    
 </details>
 
-<details><summary><a href=https://github.com/subutai-io/base/wiki/Guides><b>Guides</b></a></summary>
+<details><summary><a href=https://github.com/subutai-io/base/wiki/User Guides><b>User Guides</b></a></summary>
    
-   [Build a custom template via SS UI](https://github.com/subutai-io/base/wiki/Build-a-custom-template-via-SS-UI)    
-   [Custom Subutai Templates](https://github.com/subutai-io/base/wiki/Custom-Subutai-Templates)    
+   [Custom Templates from Subutai's Console](https://github.com/subutai-io/base/wiki/Custom-Templates-from-Subutai's-Console)    
+   [Custom Templates with Subutai CLI](https://github.com/subutai-io/base/wiki/Custom-Templates-with-Subutai-CLI)    
 </details>
 
 <details><summary><a href=https://github.com/subutai-io/base/wiki/Developer Guides><b>Developer Guides</b></a></summary>
