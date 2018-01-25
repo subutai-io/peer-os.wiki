@@ -1,5 +1,3 @@
-## Building Subutai Template
-
 This document describes steps that should be performed to build custom Subutai template based on the Debian Stretch base image. 
 
 #### Preparing environment
