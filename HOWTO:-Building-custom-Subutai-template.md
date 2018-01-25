@@ -1,31 +1,31 @@
 ## Building Subutai Template
 
-This document describes steps that should be performed to build custom Subutai template based on Ubuntu 16.04 image. 
+This document describes steps that should be performed to build custom Subutai template based on the Debian Stretch base image. 
 
 #### Preparing environment
 To build new Subutai template you need following:
 
 1) Subutai Resource host with the latest version;
 
-2) Imported ubuntu16 image to the system:
+2) Imported debian-stretch image to the system:
 ```
-# subutai import ubuntu16
-INFO[2016-05-02 12:17:56] [Importing ubuntu16]                         
+# subutai import debian-stretch
+INFO[2016-05-02 12:17:56] [Importing debian-stretch]                         
 INFO[2016-05-02 12:17:56] [Version: 4.0.0, branch: dev]                
 INFO[2016-05-02 12:17:56] Trying local repo, dial tcp 10.10.10.1:8339: getsockopt: no route to host 
-INFO[2016-05-02 12:17:57] [Downloading ubuntu16]                       
+INFO[2016-05-02 12:17:57] [Downloading debian-stretch]                       
  73.09 MB / 73.09 MB [==============================================================] 100.00%
-INFO[2016-05-02 12:18:13] [Unpacking template ubuntu16]                
+INFO[2016-05-02 12:18:13] [Unpacking template debian-stretch]                
 INFO[2016-05-02 12:18:15] 
-[Installing template ubuntu16]               
+[Installing template debian-stretch]
 # 
 ```
 
 #### Preparing container
 
-1) First of all you need to clone ubuntu16 template to container with required name:
+1) First of all you need to clone debian-stretch template to container with required name:
 ```
-# subutai clone ubuntu16 nginx
+# subutai clone debian-stretch nginx
 INFO[2016-05-02 12:22:58] [nginx started]
 INFO[2016-05-02 12:22:58] [nginx with ID CEDFD8418B76AB41DC61F14E17C6825041D0A834 successfully cloned]
 #
@@ -41,9 +41,9 @@ INFO[2016-05-02 12:22:58] [nginx with ID CEDFD8418B76AB41DC61F14E17C6825041D0A83
 ```
 
 #### Service management
-Ubuntu 16.04 uses systemd for service management.
+Debian Stretch (9.x) uses systemd for service management.
 
-Most of the services installed from Ubuntu repository provides correct services that will be started after container up. 
+Most of the services installed from Debian repositories provide the correct services that will be started after the container comes up. 
 
 But if you need to configure custom service or check that your services active you will need following command:
 
