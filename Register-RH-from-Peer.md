@@ -17,3 +17,8 @@ To automate this process you need to get the PGP fingerprint of the RH. At the p
 https://github.com/subutai-io/agent/issues/215
 
 Presume we extract the UUID which is the PGP fingerprint for now.
+
+<!--
+PARENT_PATH: /Automation
+ORIGIN: github
+-->
