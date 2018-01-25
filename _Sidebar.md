@@ -35,8 +35,8 @@
 
 <details><summary><a href=https://github.com/subutai-io/base/wiki/User Guides><b>User Guides</b></a></summary>
    
-   [Custom Templates from Subutai's Console](https://github.com/subutai-io/base/wiki/Custom-Templates-from-Subutai's-Console)    
-   [Custom Templates with Subutai CLI](https://github.com/subutai-io/base/wiki/Custom-Templates-with-Subutai-CLI)    
+   [Create Templates from CLI](https://github.com/subutai-io/base/wiki/Create-Templates-from-CLI)    
+   [Custom Templates from Console](https://github.com/subutai-io/base/wiki/Custom-Templates-from-Console)    
 </details>
 
 <details><summary><a href=https://github.com/subutai-io/base/wiki/Developer Guides><b>Developer Guides</b></a></summary>
