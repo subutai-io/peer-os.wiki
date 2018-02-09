@@ -80,6 +80,6 @@ NOTE: We use dev instead of develop as the name of the development integration b
 7. Merge back to dev, then to master.
 
 <!--
-PARENT_PATH: /Developer Guides
+PARENT_PATH: /Outdated
 ORIGIN: github
 -->
