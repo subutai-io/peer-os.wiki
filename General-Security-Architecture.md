@@ -90,3 +90,8 @@ SS Hub Module is specific for Hub, where SS can communicate to Hub and get respo
 - Creates account for Hub users.
 - Environment Build
 - Registration, heartbeats, sending RH info, RH monitoring, etc.
+
+<!--
+PARENT_PATH: /User Guides
+ORIGIN: github
+-->
