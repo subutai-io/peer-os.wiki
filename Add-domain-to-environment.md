@@ -37,3 +37,9 @@ Now here, everything is almost done, all you need to do is set your IP:
 and   
 
 [Follow this if you are a Windows user](https://github.com/subutai-io/base/wiki/Environment-application's-web-interface---Windows-users)
+
+
+<!--
+PARENT_PATH: /User Guides
+ORIGIN: github
+-->
