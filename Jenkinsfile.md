@@ -50,6 +50,6 @@ Open http://jenkins.domain/scriptApproval/ page and approve denied methods
 
 
 <!--
-PARENT_PATH: /Devops
+PARENT_PATH: /Developer Guides
 ORIGIN: github
 -->
