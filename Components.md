@@ -1,5 +1,5 @@
-* **SubOS** - we use [subOS](https://github.com/subutai-io/subos) as operating system for resource host servers. It provides necessary services for SS Console operation such as template repository ([gorjun](https://github.com/subutai-io/gorjun)), ss agent, p2p daemon etc
-* **Karaf** - Subutai Console application is based on [Karaf](http://karaf.apache.org/) OSGi framework
+* **Snap** - we use Subutai [snap](https://github.com/subutai-io/snap) to ship Peer components onto a user computer
+* **Console** - Subutai [Console](https://github.com/subutai-io/base) application exposes Peer functionality and allows to register it with Hub 
 * **LXC** - we use [Linux containers](https://linuxcontainers.org/lxc/introduction/) as basic building blocks for SS environments 
 * **P2P** - For intra-environment connectivity between containers we use our home-grown [P2P Cloud](https://github.com/subutai-io/p2p)
 * **Tray** - Tray is a convenient desktop application for working with Hub and SS. See [Tray](https://github.com/subutai-io/tray)
