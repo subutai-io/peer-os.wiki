@@ -32,11 +32,11 @@ and check the checkbox , click "Save" item.
  
 Now here, everything is almost done, all you need to do is configure domain for local tests:    
                
-[Follow this if you are a Linux user](https://github.com/subutai-io/base/wiki/Adding-local-peer-to--etc-hosts)  
+[Follow this if you are a Linux user](https://github.com/subutai-io/base/wiki/[Linux]-Adding-domain-name-to-etc-hosts)  
 
 and   
 
-[Follow this if you are a Windows user](https://github.com/subutai-io/base/wiki/[WIndows]-Adding-domain-name-to-etc-hosts)
+[Follow this if you are a Windows user](https://github.com/subutai-io/base/wiki/[Windows]-Adding-domain-name-to-etc-hosts)
 
 
 <!--
