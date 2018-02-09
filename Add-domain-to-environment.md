@@ -36,7 +36,7 @@ Now here, everything is almost done, all you need to do is configure domain for 
 
 and   
 
-[Follow this if you are a Windows user](https://github.com/subutai-io/base/wiki/Environment-application's-web-interface---Windows-users)
+[Follow this if you are a Windows user](https://github.com/subutai-io/base/wiki/[WIndows]-Adding-domain-name-to-etc-hosts)
 
 
 <!--
