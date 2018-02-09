@@ -92,6 +92,6 @@ SS Hub Module is specific for Hub, where SS can communicate to Hub and get respo
 - Registration, heartbeats, sending RH info, RH monitoring, etc.
 
 <!--
-PARENT_PATH: /Security
+PARENT_PATH: /Developer Guides
 ORIGIN: github
 -->
