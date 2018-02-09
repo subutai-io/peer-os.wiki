@@ -8,6 +8,6 @@
 * **Hub** - is a central place where users can buy, sell or utilize peers. Visit [Hub](https://hub.subut.ai)
 
 <!--
-PARENT_PATH: /Guides
+PARENT_PATH: /User Guides
 ORIGIN: github
 -->
