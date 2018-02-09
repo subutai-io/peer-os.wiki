@@ -121,3 +121,7 @@ No |Permission|Description|Details
 6 |Karaf-Server-Administration| Karaf Server administration/manager
 7 |System-Management| Overal SS and Karaf settings
 
+<!--
+PARENT_PATH: /Developer Guides
+ORIGIN: github
+-->
