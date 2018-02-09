@@ -30,9 +30,9 @@ Then, click in your environment :
 and check the checkbox , click "Save" item.  
 ![error](https://cloud.githubusercontent.com/assets/17665678/20136119/68fe490a-a69d-11e6-93bc-96be314e641e.png) 
  
-Now here, everything is almost done, all you need to do is set your IP:    
+Now here, everything is almost done, all you need to do is configure domain for local tests:    
                
-[Follow this if you are a Linux user](https://github.com/subutai-io/base/wiki/Environment-application's-web-interface---Linux-users)  
+[Follow this if you are a Linux user](https://github.com/subutai-io/base/wiki/Adding-local-peer-to--etc-hosts)  
 
 and   
 
