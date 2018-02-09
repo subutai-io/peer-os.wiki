@@ -15,3 +15,8 @@ then CTRL - X and Yes to save the file.
 Now all you need to do is to open your browser , type in your domain name and here we go : 
 
 ![error](https://cloud.githubusercontent.com/assets/17665678/20136799/f302b1a6-a6a0-11e6-83e3-5f2b220daa26.png)
+
+<!--
+PARENT_PATH: /User Guides
+ORIGIN: github
+-->
