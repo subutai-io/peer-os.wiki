@@ -47,3 +47,9 @@ Name: SS_TEST_NODE
 Value: IP of test node  
 * If you launching builded on new node, you will see errors like "Scripts not permitted to use new <method>":  
 Open http://jenkins.domain/scriptApproval/ page and approve denied methods
+
+
+<!--
+PARENT_PATH: /Devops
+ORIGIN: github
+-->
