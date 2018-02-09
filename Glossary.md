@@ -4,3 +4,8 @@
 * **Environment** is a logically grouped set of containers distributed across multiple peers that share the same network (they belong to the same p2p swarm - see more on [p2p](https://github.com/subutai-io/p2p/)).
 * **Container** is an LXC created during environment setup ( a building block of an environment).
 * **Template** is an image from which containers are created (cloned)
+
+<!--
+PARENT_PATH: /User Guides
+ORIGIN: github
+-->
