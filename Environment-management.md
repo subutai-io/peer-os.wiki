@@ -37,7 +37,7 @@ simplified version for local peer only (_local peer and management host are used
   "nodes": [
       {
         "hostname": "my-awesome-container",
-        "templateName": "ubuntu16",
+        "templateName": "ubuntu16"
       }
     ]
 }
@@ -53,7 +53,7 @@ Form parameter `topology`:
   "nodes": [
       {
         "hostname": "my-awesome-container",
-        "templateName": "ubuntu16",
+        "templateName": "ubuntu16"
       }
     ]
 }
