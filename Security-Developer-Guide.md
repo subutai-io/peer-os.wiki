@@ -20,13 +20,13 @@ into the Apache-Karaf runtime. SSL/TLS and PGP encryption is used to secure HTTP
 _Component and features details:_
 
 No |Component|Version|Details
----|---------|-------|-------
-1  |Felix|4.2.1|OSGI Framework
-2  |Karaf|3.0.5|OSGI Runtime  
-3  |Jetty|8.1.x|Web-Server  
-4  |Derby|10.12.1.1|Database
-5  |OpenJPA|2.3.0| JPA 2.0
-6  |BouncyCastle|1.52|Cryptography Library  
+| --- | --------- | ------- | ------- |
+|1    |Felix|4.2.1|OSGI Framework|
+|2    |Karaf|3.0.5|OSGI Runtime  |
+|3    |Jetty|8.1.x|Web-Server    |
+|4    |Derby|10.12.1.1|Database  |
+|5    |OpenJPA|2.3.0| JPA 2.0    |
+|6    |BouncyCastle|1.52|Cryptography Library|  
 
 (More details in [General Security Architecture](https://github.com/subutai-io/base/wiki/General-Security-Architecture)). 
 
@@ -34,13 +34,13 @@ No |Component|Version|Details
 
 ### 2. Security Modules (Bundles)<a name="security-modules"></a> 
 
-No |OSGI Module|Description
----|-----------|-----------
-1  | [identity-manager](https://github.com/subutai-io/base/tree/master/management/server/core/identity-manager)| Manages authentication and authorization, sessions and RBAC. Main Module that controls overall system identity and access permissions.
-2  | [channel-manager](https://github.com/subutai-io/base/tree/master/management/server/core/channel-manager)| Controls HTTP/HTTS tunnels. Intercepts all incoming and outgoing requests, applies encryption, authorizes Web Tokens. 
-3  | [security-Manager](https://github.com/subutai-io/base/tree/master/management/server/core/security-manager)| Contains services and tools for message encryption/decryption, PGPKey,x509 Certs management. Stores PGP private keys. 
-4  | [object-relation-manager](https://github.com/subutai-io/base/tree/master/management/server/core/object-relation-manager)| Manages relations between objects. (Object oriented Security)
-5  | [key-server](https://github.com/subutai-io/base/tree/master/management/server/core/key-server)| PGP KeyServer. Stores and manages PGP Public keys. Server is not public and available only for authorized access. 
+| No |OSGI Module|Description|
+| --- | ----------- | ----------- |
+|1  | [identity-manager](https://github.com/subutai-io/base/tree/master/management/server/core/identity-manager)| Manages authentication and authorization, sessions and RBAC. Main Module that controls overall system identity and access permissions.|
+| 2  | [channel-manager](https://github.com/subutai-io/base/tree/master/management/server/core/channel-manager)| Controls HTTP/HTTS tunnels. Intercepts all incoming and outgoing requests, applies encryption, authorizes Web Tokens.| 
+| 3  | [security-Manager](https://github.com/subutai-io/base/tree/master/management/server/core/security-manager)| Contains services and tools for message encryption/decryption, PGPKey,x509 Certs management. Stores PGP private keys. |
+| 4  | [object-relation-manager](https://github.com/subutai-io/base/tree/master/management/server/core/object-relation-manager)| Manages relations between objects. (Object oriented Security)|
+| 5  | [key-server](https://github.com/subutai-io/base/tree/master/management/server/core/key-server)| PGP KeyServer. Stores and manages PGP Public keys. Server is not public and available only for authorized access. |
 ---
 
 ### 3. Entity Relationship Diagramm (ERD)<a name="entity-rd"></a>
@@ -84,24 +84,24 @@ _Authentication entities:_
 
 _[a.UserEntity](https://github.com/subutai-io/base/blob/master/management/server/core/identity-manager/identity-manager-impl/src/main/java/io/subutai/core/identity/impl/model/UserEntity.java):_
 
-No |Field|Description|Details
----|-----|-----------|-------  
-1 |userName| Username | ...
-2 |password| Password. Salted hash of the password. | ...
-3 |salt| Salt used for password hash | ...
-4 |securityKeyId| ID of the securityKey of the user.| ... 
-5 |trustLevel| The trust level of the user | ...
-6 |authId| Authentication ID used to authenticate user with PGPKeys | ...
-7 |...   | ... | ...
+| No |Field|Description|Details|
+| ---|-----|-----------|------- | 
+| 1 |userName| Username | ... |
+| 2 |password| Password. Salted hash of the password. | ... |
+| 3 |salt| Salt used for password hash | ...
+| 4 |securityKeyId| ID of the securityKey of the user.| ... |
+| 5 |trustLevel| The trust level of the user | ... |
+| 6 |authId| Authentication ID used to authenticate user with PGPKeys | ... |
+| 7 |...   | ... | ... |
 
 _[b.UserTokenEntity](https://github.com/subutai-io/base/blob/master/management/server/core/identity-manager/identity-manager-impl/src/main/java/io/subutai/core/identity/impl/model/UserTokenEntity.java):_
 
-No |Field|Description|Details
----|-----|-----------|-------  
-1 |tokenId| ID of the Token
-2 |secret| Secret key for HMAC|
-3 |type| Token type| Values: System, Regular
-4 |...   | ... | ...
+| No |Field|Description|Details |
+| ---|-----|-----------|------- | 
+| 1 |tokenId| ID of the Token |
+| 2 |secret| Secret key for HMAC|
+| 3 |type| Token type| Values: System, Regular|
+| 4 |...   | ... | ... |
 
 * &nbsp;&nbsp;<u>**Authorization**</u><a name="rbac-authz"></a>
 
@@ -111,15 +111,15 @@ _Service annotation:_
 ![Secure Service](https://cloud.githubusercontent.com/assets/11713346/19597277/73656190-97b5-11e6-8aab-6b8f40d97eb5.png)
 
 
-No |Permission|Description|Details
----|-----|-----------|-------  
-1 |Identity-Management| User/Role managemnt
-2 |Peer-Management| Peer relation permissions
-3 |Environment-Management| Environment management (all LXC container related permissions)
-4 |Resource-Management| Resource host management
-5 |Template-Management| Kurjun (GORJUN) permissions, that allows template management.
-6 |Karaf-Server-Administration| Karaf Server administration/manager
-7 |System-Management| Overal SS and Karaf settings
+| No |Permission|Description|Details |
+| --- | ----- | ----------- | ------- |
+| 1 |Identity-Management| User/Role managemnt|
+| 2 |Peer-Management| Peer relation permissions|
+| 3 |Environment-Management| Environment management (all LXC container related permissions)|
+| 4 |Resource-Management| Resource host management|
+| 5 |Template-Management| Kurjun (GORJUN) permissions, that allows template management.|
+| 6 |Karaf-Server-Administration| Karaf Server administration/manager|
+| 7 |System-Management| Overal SS and Karaf settings|
 
 <!--
 PARENT_PATH: /Developer Guides
