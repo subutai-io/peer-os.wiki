@@ -14,11 +14,6 @@
    [Register RH with Peer](https://github.com/subutai-io/peer-os/wiki/Register-RH-with-Peer)    
 </details>
 
-<details><summary><a href=https://github.com/subutai-io/peer-os/wiki/Uncategorized><b>Uncategorized</b></a></summary>
-   
-   [Remote desktop capability with Subutai containers [ research   discussions ]](https://github.com/subutai-io/peer-os/wiki/Remote-desktop-capability-with-Subutai-containers-[-research---discussions-])    
-</details>
-
 <details><summary><a href=https://github.com/subutai-io/peer-os/wiki/User Guides><b>User Guides</b></a></summary>
    
    [Components](https://github.com/subutai-io/peer-os/wiki/Components)    
@@ -38,6 +33,7 @@
    [General Security Architecture](https://github.com/subutai-io/peer-os/wiki/General-Security-Architecture)    
    [Jenkinsfile](https://github.com/subutai-io/peer-os/wiki/Jenkinsfile)    
    [Release the Management Server](https://github.com/subutai-io/peer-os/wiki/Release-the-Management-Server)    
+   [Remote desktop feature](https://github.com/subutai-io/peer-os/wiki/Remote-desktop-feature)    
    [Security Developer Guide](https://github.com/subutai-io/peer-os/wiki/Security-Developer-Guide)    
 </details>
 
