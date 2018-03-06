@@ -32,3 +32,8 @@ Test result:
 **System design: EZ Desktop solution for Subutai containers**
 
 https://github.com/subutai-io/base/wiki/EZ-Desktop-solution-for-Subutai-containers
+
+<!--
+PARENT_PATH: /Developer Guides
+ORIGIN: github
+-->
