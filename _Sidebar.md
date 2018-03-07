@@ -1,10 +1,11 @@
 
 <details><summary><a href=https://github.com/subutai-io/peer-os/wiki/REST API><b>REST API</b></a></summary>
-   
-   [Destroy environment or container](https://github.com/subutai-io/peer-os/wiki/Destroy-environment-or-container)    
-   [List Environments](https://github.com/subutai-io/peer-os/wiki/List-Environments)    
+
    [Login](https://github.com/subutai-io/peer-os/wiki/Login)    
-   [Manage environments](https://github.com/subutai-io/peer-os/wiki/Manage-environments)    
+   [List Environments](https://github.com/subutai-io/peer-os/wiki/List-Environments)    
+   [Manage environments](https://github.com/subutai-io/peer-os/wiki/Manage-environments)  
+   [Destroy environment or container](https://github.com/subutai-io/peer-os/wiki/Destroy-environment-or-container)    
+   [Updates](https://github.com/subutai-io/peer-os/wiki/Updates-API)  
 </details>
 
 <details><summary><a href=https://github.com/subutai-io/peer-os/wiki/Automation><b>Automation</b></a></summary>
