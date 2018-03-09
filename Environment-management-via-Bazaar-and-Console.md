@@ -1,4 +1,4 @@
-| Operations\Environments | Local env via Console | Local env via Hub | Hub env via Console | Hub env via Hub |
+| Operations\Environments | Local env via Console | Local env via Bazaar | Bazaar env via Console | Bazaar env via Bazaar |
 |:-----------------------:|:---------------------:|:-----------------:|:-------------------:|:---------------:|
 |    Create environment   |          yes          |         no        |          no         |       yes       |
 |   Destroy environment   |          yes          |        yes        |         yes         |       yes       |

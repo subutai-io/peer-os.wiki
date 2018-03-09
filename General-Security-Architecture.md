@@ -71,23 +71,23 @@ Also HMAC-SHA can be replaced with any RSA keypairs. There can be used PGP-KeyPa
 *  **HUB and Subutai Commucations**
 
 
-Hub and SS can communicate with 2 ways:
+Bazaar and SS can communicate with 2 ways:
 
-1. Direct request from Hub to SS Web client.
-1. SS Hub module requests to Hub, Hub communicates only with responses.
+1. Direct request from Bazaar to SS Web client.
+1. SS Bazaar module requests to Bazaar, Bazaar communicates only with responses.
 
 
 ![](https://cloud.githubusercontent.com/assets/11713346/19468993/39be5b08-953b-11e6-9861-fca4708a4c3f.png)
 
 _**How it works:**_
 
-When Hub uses SS Web Client, it uses same RESTs with MH Console.
+When Bazaar uses SS Web Client, it uses same RESTs with MH Console.
 - Heartbeat trigger
 - Authenticate with signed AuthID  
 - Authenticate with JWT Token
-SS Hub Module is specific for Hub, where SS can communicate to Hub and get responses.
-- Hub Module uses both SS API and SS Web client.
-- Creates account for Hub users.
+SS Bazaar Module is specific for Bazaar, where SS can communicate to Bazaar and get responses.
+- Bazaar Module uses both SS API and SS Web client.
+- Creates account for Bazaar users.
 - Environment Build
 - Registration, heartbeats, sending RH info, RH monitoring, etc.
 

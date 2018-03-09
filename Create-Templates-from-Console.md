@@ -2,7 +2,7 @@
 This document describes steps that should be performed to build a custom Subutai template based on the Debian Stretch image using the Subutai Console. _Power users or admins may prefer the [Create Templates from CLI](https://github.com/subutai-io/base/wiki/Create-Templates-from-CLI) guide._ 
 
 #### Prerequisites
-In order to be able to create a custom template, you must make sure that you set your PGP key in the **User Identity -> Account settings** section. The **same** key must be registered on Hub in **User Settings** area! Use Subutai E2E browser plugin for this (https://subutai.io/ss-e2e-plugin.html).
+In order to be able to create a custom template, you must make sure that you set your PGP key in the **User Identity -> Account settings** section. The **same** key must be registered on Bazaar in **User Settings** area! Use Subutai E2E browser plugin for this (https://subutai.io/ss-e2e-plugin.html).
 
 #### Create subutai environment
 To create a custom template, you need to choose a parent template from the list of available templates and create a single container environment out of it:
@@ -28,3 +28,4 @@ The operation will take some time.
 PARENT_PATH: /User Guides
 ORIGIN: github
 -->
+

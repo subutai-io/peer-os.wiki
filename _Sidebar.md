@@ -11,7 +11,7 @@
 <details><summary><a href=https://github.com/subutai-io/peer-os/wiki/Automation><b>Automation</b></a></summary>
    
    [Environment management](https://github.com/subutai-io/peer-os/wiki/Environment-management)    
-   [Register Peer  with  Hub](https://github.com/subutai-io/peer-os/wiki/Register-Peer--with--Hub)    
+   [Register Peer  with  Bazaar](https://github.com/subutai-io/peer-os/wiki/Register-Peer--with--Bazaar)    
    [Register RH with Peer](https://github.com/subutai-io/peer-os/wiki/Register-RH-with-Peer)    
 </details>
 
@@ -21,7 +21,7 @@
    [Configure domain for environment](https://github.com/subutai-io/peer-os/wiki/Configure-domain-for-environment)    
    [Create Templates from CLI](https://github.com/subutai-io/peer-os/wiki/Create-Templates-from-CLI)    
    [Create Templates from Console](https://github.com/subutai-io/peer-os/wiki/Create-Templates-from-Console)    
-   [Environment management via Hub and Console](https://github.com/subutai-io/peer-os/wiki/Environment-management-via-Hub-and-Console)    
+   [Environment management via Bazaar and Console](https://github.com/subutai-io/peer-os/wiki/Environment-management-via-Bazaar-and-Console)    
    [EZ Desktop solution for Subutai containers](https://github.com/subutai-io/peer-os/wiki/EZ-Desktop-solution-for-Subutai-containers)    
    [Glossary](https://github.com/subutai-io/peer-os/wiki/Glossary)    
    [How it works](https://github.com/subutai-io/peer-os/wiki/How-it-works)    
@@ -37,4 +37,5 @@
    [Remote desktop feature](https://github.com/subutai-io/peer-os/wiki/Remote-desktop-feature)    
    [Security Developer Guide](https://github.com/subutai-io/peer-os/wiki/Security-Developer-Guide)    
 </details>
+
 

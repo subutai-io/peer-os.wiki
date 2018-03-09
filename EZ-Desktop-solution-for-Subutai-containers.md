@@ -6,27 +6,27 @@ Subutai users can have desktop applications running on Subutai containers. For t
 
 ### System design
 
-* If a Desktop application is running on Subutai container, Subutai Console should inform Subutai Hub and provide information about which desktop is running and version, etc. 
-* After receiving desktop info from Subutai Console, Subutai Hub should define do we support this desktop type on EZ-Desktop and inform Subutai Tray. 
+* If a Desktop application is running on Subutai container, Subutai Console should inform Subutai Bazaar and provide information about which desktop is running and version, etc. 
+* After receiving desktop info from Subutai Console, Subutai Bazaar should define do we support this desktop type on EZ-Desktop and inform Subutai Tray. 
 * Subutai Tray will provide access to the container.  
 
 **Functionalities:**
 * EZ-Desktop button for Subutai Tray
 * EZ-Desktop button for Subutai Console (via Tray)
-* EZ-Desktop button for Subutai Hub (via Tray)
+* EZ-Desktop button for Subutai Bazaar (via Tray)
 
 
 ### How EZ-Desktop works in Subutai Console
 
-* Subutai Console while providing container info to Hub, will add new fields like **desktop** info. 
+* Subutai Console while providing container info to Bazaar, will add new fields like **desktop** info. 
 
 ***
 
-### How EZ-Desktop works in Subutai Hub
+### How EZ-Desktop works in Subutai Bazaar
 
 Useful links (tempo.): https://wiki.x2go.org/doku.php/wiki:advanced:x2goplugin (Browser plugin)
-* Will have info about containers, In the new feature, Hub will have info about Desktop interface, running inside the container. 
-* Tray and any other clients will get info from Hub
+* Will have info about containers, In the new feature, Bazaar will have info about Desktop interface, running inside the container. 
+* Tray and any other clients will get info from Bazaar
 * Will have Ez-Desktop button, which will depend on Tray
 
 ***
