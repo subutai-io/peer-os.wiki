@@ -14,7 +14,7 @@ Our [Control Center app](https://github.com/subutai-io/control-center) provides 
 Moreover, you can peer your Subutai with another remote Subutai and use its resources or share yours with it.
 And, finally, the yummiest in the end, you can sell your data center resources and buy someone's resources ( or share resources on a free basis ) via our [Subutai Bazaar](https://bazaar.subutai.io/).
 
-[Get started](https://subutai.io/install/index.html) now.
+[Get started](https://subutai.io/getting-started.html) now.
 
 Enjoy!
 
