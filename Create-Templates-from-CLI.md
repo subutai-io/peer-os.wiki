@@ -75,7 +75,7 @@ After these operations you can use systemctl commands to manipulate your service
 #### Exporting prepared template
 To finish template preparation you just need to export your container:
 ```
-# subutai export nginx
+# subutai export nginx -t {cdn-token}
 INFO[2016-05-02 12:48:42] [nginx promoted]                             
 INFO[2016-05-02 12:48:45] [nginx exported to /var/snap/subutai/common/lxc/tmpdir/nginx-subutai-template_4.0.0_amd64.tar.gz] 
 # 
