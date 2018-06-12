@@ -19,7 +19,7 @@ To create a custom template, you need to choose a parent template from the list 
 
 6. Go brack to **Environment -> Containers** section and select our environment, its single container shold be displayed. Next to the container under "Options" category select "Create template" option, a template creation dialog should pop up.
 
-7. In the dialog, you can enter the name of a future template and optionally make it **private**. Click "Create" button.
+7. In the dialog, you can enter the name of a future template and version. Click "Create" button.
 The operation will take some time.
 
 8. Close the dialog upon template creation, and go to **Environment -> Environments** section. You may have to refresh the page to see your template in the templates list on the right side bar under category "Own".
