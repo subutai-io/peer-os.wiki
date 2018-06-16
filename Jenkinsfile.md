@@ -11,17 +11,17 @@ Build process, stored in _Jenkinsfile_ comprises steps (_stages_):
 * use local (on host system) RH to create template
 
 **Update management on test node**:  
-To improve stability we are running Integration Tests on builded artifacts. Tests will run only for _dev_ and _hotfix-*_ (any branch with this prefix) branches.  
+To improve stability we are running Integration Tests on built artifacts. Tests will run only for \_dev\_ and \_hotfix-*\_ (any branch with this prefix) branches.  
 Comprises the steps:
 * Check name of current branch
-* Cleanup Test Node - destroy all existing containers, install latest snap
+* Cleanup Test Node - destroy all existing containers, install latest version of PeerOS
 * Copy the previously builded template to test-node
 * Install copied template
 * Wait for Subutai Social Web Console ready and run Integration Tests
 * Copy tests results to shared (via web) directory to provide access to them.
 
 **Deploy artifacts on kurjun**:  
-Deploy _deb_ and _template_ to cdn is performed only for _dev_ and _master_ branches.
+Deploy \_deb\_ and \_template\_ to cdn is performed only for \_dev\_ and \_master\_ branches.
 * Get id of current file in cdn
 * Upload new file
 * Delete old from cdn.
