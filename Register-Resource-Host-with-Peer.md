@@ -1,9 +1,16 @@
-Peers with management installed can have Resource Hosts (RH) join the peer by being register. Conversely, they can leave by being unregistered. We explain how to automate this process.
+Peers with the Subutai Console installed can have resource hosts (RH) added through registration. You also have the option to delete them from the peer. Read on to find out how to automate these processes.
 
-REST API
+REST APIs for RH registration
 --------
 
-The Subutai Management Console exposes REST APIs that can be used to achieve automated addition and deletion of a RH. Here's the list of REST API's we will use:
+The Subutai Console exposes the following REST APIs that can be used to add or delete a resource host:
+```
+GET https://$ip:8443/rest/v1/registration/requests
+```
+Lists the IDs (PGP fingerprints) of resource hosts discovered via SSDP on the LAN. Use these IDs below to identify the resource host to be registered or unregistered with the peer.
+```
+POST https://$ip:8443/rest/v1/registration/requests/{id}/approve
+```
 
 * `GET https://$ip:8443/rest/v1/registration/requests` - lists the IDs (PGP fingerprints) of RHs on discovered via SSDP on the LAN
 * `POST https://$ip:8443/rest/v1/registration/requests/{id}/approve` - approves the registration of a RH to join the peer using the ID (PGP fingerprint) of the RH
