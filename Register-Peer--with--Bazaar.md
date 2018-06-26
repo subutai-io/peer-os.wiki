@@ -5,7 +5,7 @@ Prior to registering, you must have created and set up a Subutai Bazaar account.
 To register your peer, use:  
    ```
    POST /rest/v1/hub/register
-
+   ```
 Include the following form attributes:  
    - ``email`` - Email address used for the Bazaar account
    - ``password`` - Bazaar account password
