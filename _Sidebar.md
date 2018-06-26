@@ -10,10 +10,11 @@
 </details>
 
 <details><summary><a href=https://github.com/subutai-io/peer-os/wiki/Automation><b>Automation</b></a></summary>
-   
+
    [Environment management](https://github.com/subutai-io/peer-os/wiki/Environment-management)    
    [Register Peer  with  Bazaar](https://github.com/subutai-io/peer-os/wiki/Register-Peer--with--Bazaar)    
-   [Register Resource Host with Peer](https://github.com/subutai-io/peer-os/wiki/Register-Resource-Host-with-Peer)    
+   [Register Resource Host with Peer](https://github.com/subutai-io/peer-os/wiki/Register-Resource-Host-with-Peer)  
+  
 </details>
 
 <details><summary><a href=https://github.com/subutai-io/peer-os/wiki/User Guides><b>User Guides</b></a></summary>
@@ -34,7 +35,7 @@
 </details>
 
 <details><summary><a href=https://github.com/subutai-io/peer-os/wiki/Developer Guides><b>Developer Guides</b></a></summary>
-   
+
    [General Security Architecture](https://github.com/subutai-io/peer-os/wiki/General-Security-Architecture)    
    [Jenkinsfile](https://github.com/subutai-io/peer-os/wiki/Jenkinsfile)    
    [Release the Management Server](https://github.com/subutai-io/peer-os/wiki/Release-the-Management-Server)    
