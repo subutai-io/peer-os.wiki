@@ -12,7 +12,7 @@
    
    [Environment management](https://github.com/subutai-io/peer-os/wiki/Environment-management)    
    [Register Peer  with  Bazaar](https://github.com/subutai-io/peer-os/wiki/Register-Peer--with--Bazaar)    
-   [Register RH with Peer](https://github.com/subutai-io/peer-os/wiki/Register-Resource-Host-with-Peer)    
+   [Register Resource Host with Peer](https://github.com/subutai-io/peer-os/wiki/Register-Resource-Host-with-Peer)    
 </details>
 
 <details><summary><a href=https://github.com/subutai-io/peer-os/wiki/User Guides><b>User Guides</b></a></summary>
