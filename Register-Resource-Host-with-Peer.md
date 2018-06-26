@@ -20,7 +20,7 @@ Automate RH addition/removal
 ----------
 To automate these processes, you only need the PGP fingerprint of the resource host. Extract the fingerprint from the response returned from either of the following:
 * `GET https://$ip:8443/rest/v1/registration/requests`
-* Execute this command on RH: `subutai info id`  
+* `subutai info id` - Execute this command on the RH
 
 
 <!-- Updated 6/26/2018
