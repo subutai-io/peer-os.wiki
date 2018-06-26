@@ -3,13 +3,11 @@ Multiple environments can be erected, destroyed and modified on a peer
 REST API
 --------
 
-0) Authenticate  
-`POST /login` ( x-www-form-urlencoded params)
+0) Authenticate: `POST /login` ( x-www-form-urlencoded params)
 
    `username` and `password`
 
-1) Create environment   
-`POST /rest/v1/environments `
+1) Create environment: `POST /rest/v1/environments `
 
    Form parameter `topology`:
 
@@ -42,9 +40,7 @@ REST API
       ]
    }
    ```
-2) Modify environment: add 1 container to existing environment  
-
-   `PUT /rest/v1/environments/{environment-id} `
+2) Modify environment by adding 1 container to existing environment: `PUT /rest/v1/environments/{environment-id} `  
 
    Form parameter `topology`:
 
@@ -59,14 +55,11 @@ REST API
    }
    ```
 
-3) List environments  
-   `GET /rest/v1/environments/`
+3) List environments: `GET /rest/v1/environments/`
 
-4) Destroy environment  
-   `DELETE /rest/v1/environments/{environment-id}`
+4) Destroy environment: `DELETE /rest/v1/environments/{environment-id}`
 
-5) Destroy container  
-`DELETE /rest/v1/environments/containers/{container-id}`  
+5) Destroy container: `DELETE /rest/v1/environments/containers/{container-id}`  
 
 <!--
 PARENT_PATH: /Automation
