@@ -7,10 +7,11 @@ The Subutai Console exposes the following REST APIs that can be used to add or d
 ```
 GET https://$ip:8443/rest/v1/registration/requests
 ```
-Lists the IDs (PGP fingerprints) of resource hosts discovered via SSDP on the LAN. Use these IDs below to identify the resource host to be registered or unregistered with the peer.
+- Lists the IDs (PGP fingerprints) of resource hosts discovered via SSDP on the LAN. Use those IDs below to identify the resource host to be added or removed from the peer.
 ```
 POST https://$ip:8443/rest/v1/registration/requests/{id}/approve
 ```
+- Approves the registration of a resource host, allowing it to join the peer using its ID
 
 * `GET https://$ip:8443/rest/v1/registration/requests` - lists the IDs (PGP fingerprints) of RHs on discovered via SSDP on the LAN
 * `POST https://$ip:8443/rest/v1/registration/requests/{id}/approve` - approves the registration of a RH to join the peer using the ID (PGP fingerprint) of the RH
