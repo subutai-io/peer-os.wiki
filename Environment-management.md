@@ -6,7 +6,7 @@ REST API
 0) Authentication:
 `POST /login` ( x-www-form-urlencoded params):
 
-`username` and `password`
+   `username` and `password`
 
 1) Create environment: 
 `POST /rest/v1/environments `
