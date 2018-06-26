@@ -6,6 +6,7 @@
    [Manage environments](https://github.com/subutai-io/peer-os/wiki/Manage-environments)  
    [Destroy environment or container](https://github.com/subutai-io/peer-os/wiki/Destroy-environment-or-container)    
    [Updates](https://github.com/subutai-io/peer-os/wiki/Updates-API)  
+
 </details>
 
 <details><summary><a href=https://github.com/subutai-io/peer-os/wiki/Automation><b>Automation</b></a></summary>
@@ -29,6 +30,7 @@
    
    [[Linux] Adding domain name to etc hosts](https://github.com/subutai-io/peer-os/wiki/[Linux]-Adding-domain-name-to-etc-hosts)    
    [[Windows] Adding domain name to etc hosts](https://github.com/subutai-io/peer-os/wiki/[Windows]-Adding-domain-name-to-etc-hosts)    
+
 </details>
 
 <details><summary><a href=https://github.com/subutai-io/peer-os/wiki/Developer Guides><b>Developer Guides</b></a></summary>
@@ -38,6 +40,7 @@
    [Release the Management Server](https://github.com/subutai-io/peer-os/wiki/Release-the-Management-Server)    
    [Remote desktop feature](https://github.com/subutai-io/peer-os/wiki/Remote-desktop-feature)    
    [Security Developer Guide](https://github.com/subutai-io/peer-os/wiki/Security-Developer-Guide)    
+
 </details>
 
 
