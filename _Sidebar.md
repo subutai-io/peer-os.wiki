@@ -20,14 +20,18 @@
 
    [Glossary](https://github.com/subutai-io/peer-os/wiki/Glossary)  
    [Components](https://github.com/subutai-io/peer-os/wiki/Components)    
-   [How it works](https://github.com/subutai-io/peer-os/wiki/How-it-works)
-  
+   [How it works](https://github.com/subutai-io/peer-os/wiki/How-it-works)   
+
+   ---
+
    [Configure domain for environment](https://github.com/subutai-io/peer-os/wiki/Configure-domain-for-environment)    
    [Create Templates from CLI](https://github.com/subutai-io/peer-os/wiki/Create-Templates-from-CLI)    
    [Create Templates from Console](https://github.com/subutai-io/peer-os/wiki/Create-Templates-from-Console)    
    [Environment management via Bazaar and Console](https://github.com/subutai-io/peer-os/wiki/Environment-management-via-Bazaar-and-Console)    
-   [EZ Desktop solution for Subutai containers](https://github.com/subutai-io/peer-os/wiki/EZ-Desktop-solution-for-Subutai-containers)    
-   
+   [EZ Desktop solution for Subutai containers](https://github.com/subutai-io/peer-os/wiki/EZ-Desktop-solution-for-Subutai-containers)   
+  
+   ---
+
    [[Linux] Adding domain name to etc hosts](https://github.com/subutai-io/peer-os/wiki/[Linux]-Adding-domain-name-to-etc-hosts)    
    [[Windows] Adding domain name to etc hosts](https://github.com/subutai-io/peer-os/wiki/[Windows]-Adding-domain-name-to-etc-hosts)    
 
