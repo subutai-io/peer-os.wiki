@@ -7,20 +7,29 @@ The Subutai Console exposes the following REST APIs that can be used to add or d
 ```
 GET https://$ip:8443/rest/v1/registration/requests
 ```
-- Lists the IDs (PGP fingerprints) of resource hosts discovered via SSDP on the LAN. Use those IDs below to identify the resource host to be added or removed from the peer.
+\- Lists the IDs (PGP fingerprints) of resource hosts discovered via SSDP on the LAN. Use those IDs below to identify the resource host to be added or removed from the peer.
 ```
 POST https://$ip:8443/rest/v1/registration/requests/{id}/approve
 ```
-- Approves the registration of a resource host, allowing it to join the peer using its ID
+\- Approves the registration of a resource host, allowing it to join the peer using its ID
+```
+POST https://ip:8443//rest/v1/registration/requests/{id}/remove
+```
+\- Deletes a resource host from the peer using its ID
 
 * `GET https://$ip:8443/rest/v1/registration/requests` - lists the IDs (PGP fingerprints) of RHs on discovered via SSDP on the LAN
 * `POST https://$ip:8443/rest/v1/registration/requests/{id}/approve` - approves the registration of a RH to join the peer using the ID (PGP fingerprint) of the RH
 * `POST https://ip:8443//rest/v1/registration/requests/{id}/remove` - removes the registration, unregisters, a RH to leave the peer using the ID (PGP fingerprint) of the RH
 
-Automating
+Automate RH addition/removal
 ----------
+To automate these processes, you only need the PGP fingerprint of the resource host. Extract the fingerprint from the response returned from either of the following:
+* `GET https://$ip:8443/rest/v1/registration/requests`
+* Execute this command on RH: `subutai info id`
 
+<!-- Updated 6/26/2018
 To automate this process you need to get the PGP fingerprint of the RH. The RH fingerprint can be extracted from the responses returned by `GET https://$ip:8443/rest/v1/registration/requests` or by executing the following command on RH: `subutai info id`
+-->
 
 <!--
 PARENT_PATH: /Automation
