@@ -27,7 +27,7 @@ REST API
            "resourceHostId": "place-rh-id-here",
            "peerId": "place-peer-id-here" 
          }
-     ]
+      ]
    }
    ```
    simplified version for local peer only (_local peer and management host are used by default, template is looked up by name among **verified** templates only, container size by default is TINY_):
