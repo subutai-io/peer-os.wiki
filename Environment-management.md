@@ -39,7 +39,7 @@ REST API
            "hostname": "my-awesome-container",
            "templateName": "ubuntu16"
          }
-       ]
+      ]
    }
    ```
 2) Modify environment: add 1 container to existing environment  
@@ -55,7 +55,7 @@ REST API
            "hostname": "my-awesome-container",
            "templateName": "ubuntu16"
          }
-       ]
+      ]
    }
    ```
 
@@ -66,7 +66,7 @@ REST API
    `DELETE /rest/v1/environments/{environment-id}`
 
 5) Destroy container  
-`DELETE /rest/v1/environments/containers/{container-id}`
+`DELETE /rest/v1/environments/containers/{container-id}`  
 
 <!--
 PARENT_PATH: /Automation
