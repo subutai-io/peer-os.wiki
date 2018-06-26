@@ -3,14 +3,15 @@ Peers that you create manually or through the Subutai Control Center can be shar
 Prior to registering, you must have created and set up a Subutai Bazaar account.
 
 To register your peer, use:  
-   ```
+   ``
    POST /rest/v1/hub/register
-   ```
+   ``
 Include the following form attributes:  
    - ``email`` - Email address used for the Bazaar account
    - ``password`` - Bazaar account password
    - ``peerName`` - Unique name given to the peer
-   - ```peerScope``` - Scope of peer use or exposure, either ```Private``` or ```Public```
+   - ``peerScope`` - Scope of peer use or exposure, either ``Private`` or ``Public``
+
 
 <!-- Updated 6/26/2018
 From @Dilshat on Slack:
