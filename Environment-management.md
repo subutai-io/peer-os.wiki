@@ -40,7 +40,8 @@ REST API
       ]
    }
    ```
-2) Modify environment by adding 1 container to existing environment: `PUT /rest/v1/environments/{environment-id} `  
+2) Modify environment by adding 1 container to existing environment:  
+   `PUT /rest/v1/environments/{environment-id} `  
 
    Form parameter `topology`:
 
