@@ -15,7 +15,7 @@ To create a custom template, you need to choose a parent template from the list 
 
 4. When environment is built, click on its name in the table below the design area to move to **Environment -> Containers** section.
 
-5. You can access container via SS Console by clicking on the container name, or using our Tray (https://github.com/subutai-io/tray/wiki/User-guide) application. Then you can install required software and perform necessary configuration inside the container.
+5. You can access container via Subutai Console by clicking on the container name, or using our Tray (https://github.com/subutai-io/tray/wiki/User-guide) application. Then you can install required software and perform necessary configuration inside the container.
 
 6. Go brack to **Environment -> Containers** section and select our environment, its single container shold be displayed. Next to the container under "Options" category select "Create template" option, a template creation dialog should pop up.
 
