@@ -36,4 +36,4 @@ If there are any quota changes for existing containers, new quota sizes are cons
 
 When comparing, requested resources variables are also multiplied by **ACCOMMODATION_OVERHEAD_FACTOR** which is equal to **1.01**.
 
-If available resource variables are greater thaт or equal to requested resource variables, peer allows to create the requested containers.
+If available resource variables are greater than or equal to requested resource variables, peer allows to create the requested containers.
