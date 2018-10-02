@@ -24,7 +24,7 @@ HUGE.disk=100GiB
 #### How check is made
 
 Each new container creation request is summed up to requested amount.
-For example, if a TINY container is requested, its RAM size 2656 MB is summed up to _requestedRam_ variable,
+For example, if a TINY container is requested, its RAM size 256 MB is summed up to _requestedRam_ variable,
 its DISK size 4 GB is summed up to _requestedDisk_ variable, and its CPU size 10% is summed up to _requestedCpu_ variable.
 
 Then these sums are compared to available resources on an RH (_availableRam, availableDisk and availableCpu_). 
