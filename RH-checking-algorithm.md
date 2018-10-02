@@ -32,8 +32,8 @@ Note: _availableCpu_ is calculated as `numberOfCores * 100`
 
 If there are existing containers on an RH, their historical resource consumption for the last hour is added to available resources variables and their sizes are added to requested resources variables before comparison.
 
-If there are any quota changes for existing containers, new quota sizes are considered in calculations.
+If there are any quota changes for existing containers, new quota sizes are considered in the calculation.
 
 When comparing, requested resources variables are also multiplied by **ACCOMMODATION_OVERHEAD_FACTOR** which is equal to **1.01**.
 
-If available resource variables are greater that or equal to requested resource variables, peer allows to create the requested containers.
+If available resource variables are greater thaт or equal to requested resource variables, peer allows to create the requested containers.
