@@ -34,5 +34,6 @@ If there are existing containers on an RH, their historical resource consumption
 
 If there are any quota changes for existing containers, new quota sizes are considered in calculations.
 
-When comparing, requested resources variables are also multiplied by **ACCOMMODATION_OVERHEAD_FACTOR** which is equal to **1.01**
+When comparing, requested resources variables are also multiplied by **ACCOMMODATION_OVERHEAD_FACTOR** which is equal to **1.01**.
+
 If available resource variables are greater that or equal to requested resource variables, peer allows to create the requested containers.
