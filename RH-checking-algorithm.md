@@ -28,7 +28,7 @@ For example, if a TINY container is requested, its RAM size 256 MB is summed up 
 its DISK size 4 GB is summed up to _requestedDisk_ variable, and its CPU size 10% is summed up to _requestedCpu_ variable.
 
 Then these sums are compared to available resources on an RH (_availableRam, availableDisk and availableCpu_). 
-Note: _availableCpu_ is calculated as `numberOfCores * 100`
+Note: _availableCpu_ is calculated as `numberOfCores * idleCpu`
 
 If there are existing containers on an RH, their historical resource consumption for the last hour is added to available resources variables and their sizes are added to requested resources variables before comparison.
 
